@@ -1,6 +1,6 @@
 # Scraper health
 
-Last run: 2026-12-04T21:45:55.709176+00:00
+Last run: 2026-12-04T22:08:08.257247+00:00
 
 ## Needs a look
 
@@ -8,7 +8,7 @@ Last run: 2026-12-04T21:45:55.709176+00:00
 
 ## Fixed automatically
 
-- Nothing
+- linkedin: a search failed once and worked on retry
 
 ## Resting careers sites
 
@@ -16,16 +16,16 @@ Last run: 2026-12-04T21:45:55.709176+00:00
 
 ## Totals
 
-- raw: 2385
-- candidates: 135
-- descriptions_read: 51
-- stored: 135
-- matching: 59
-- new: 59
+- raw: 2632
+- candidates: 134
+- descriptions_read: 10
+- stored: 145
+- matching: 61
+- new: 61
 - startups: 0
 - hackathons: 1
-- minutes: 16.9
-- emailed: False
+- minutes: 13.8
+- emailed: True
 
 ## Jobs found per source, recent runs
 
@@ -33,3 +33,4 @@ Last run: 2026-12-04T21:45:55.709176+00:00
 |---|---|---|---|---|---|---|---|
 | 2026-12-04T20:30 | 1267 | 240 | 0 | 1 | 96 | 0 | 0 |
 | 2026-12-04T21:45 | 1267 | 240 | 0 | 1 | 103 | 775 | 0 |
+| 2026-12-04T22:08 | 1388 | 240 | 0 | 1 | 103 | 901 | 0 |
