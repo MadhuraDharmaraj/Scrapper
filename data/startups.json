@@ -1,0 +1,10 @@
+{
+ "boards": {
+  "Edison Group": "greenhouse:edison",
+  "Hardman & Co": "none",
+  "Jefferies": "none",
+  "New Street Research": "none",
+  "Redburn Atlantic": "none"
+ },
+ "first_seen": {}
+}
