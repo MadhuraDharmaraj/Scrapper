@@ -1,11 +1,11 @@
 {
  "broken": [],
- "candidates": 134,
- "descriptions_read": 10,
+ "candidates": 136,
+ "descriptions_read": 2,
  "dropped": {
-  "age": 947,
-  "role": 1146,
-  "senior": 144
+  "age": 895,
+  "role": 1036,
+  "senior": 120
  },
  "emailed": true,
  "errors": {
@@ -14,30 +14,31 @@
  "excluded": {
   "experience_words": 4,
   "refuses_sponsorship": 3,
-  "sponsorship": 53,
+  "sponsorship": 55,
   "unread": 1,
   "years": 23
  },
  "fixed": [
+  "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry"
  ],
  "found": {
-  "careers": 1388,
+  "careers": 1267,
   "efinancialcareers": 240,
   "google": 0,
   "hackathons": 1,
-  "indeed": 103,
-  "linkedin": 901,
+  "indeed": 104,
+  "linkedin": 796,
   "startups": 0
  },
  "hackathons": 1,
  "matching": 61,
- "minutes": 13.8,
- "new": 61,
- "raw": 2632,
+ "minutes": 14.4,
+ "new": 0,
+ "raw": 2407,
  "startups": 0,
- "stored": 145,
- "time": "2026-12-04T22:08:08.257247+00:00",
+ "stored": 147,
+ "time": "2026-12-04T22:59:42.819240+00:00",
  "warnings": [
   "1 job descriptions not read within the time budget; they are read next run"
  ]
