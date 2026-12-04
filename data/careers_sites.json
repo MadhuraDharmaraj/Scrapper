@@ -1,0 +1,189 @@
+{
+ "sites": {
+  "AbbVie": {
+   "platform": "smartrecruiters",
+   "token": "abbvie"
+  },
+  "Air Liquide": {
+   "platform": "greenhouse",
+   "token": "air"
+  },
+  "Airbnb": {
+   "platform": "greenhouse",
+   "token": "airbnb"
+  },
+  "Analog Devices": {
+   "platform": "ashby",
+   "token": "analog"
+  },
+  "Apollo Global Management": {
+   "platform": "greenhouse",
+   "token": "apollo"
+  },
+  "Applied Materials": {
+   "platform": "ashby",
+   "token": "applied"
+  },
+  "Arista Networks": {
+   "platform": "smartrecruiters",
+   "token": "aristanetworks"
+  },
+  "Artemis Investment Management": {
+   "platform": "ashby",
+   "token": "artemis"
+  },
+  "Capital Group": {
+   "platform": "lever",
+   "token": "capital"
+  },
+  "Charles Schwab": {
+   "platform": "greenhouse",
+   "token": "charles"
+  },
+  "Cloudflare": {
+   "platform": "greenhouse",
+   "token": "cloudflare"
+  },
+  "Continental": {
+   "platform": "smartrecruiters",
+   "token": "continental"
+  },
+  "Datadog": {
+   "platform": "greenhouse",
+   "token": "datadog"
+  },
+  "Delivery Hero": {
+   "platform": "smartrecruiters",
+   "token": "deliveryhero"
+  },
+  "DocuSign": {
+   "platform": "lever",
+   "token": "docusign"
+  },
+  "Domino's Pizza": {
+   "platform": "smartrecruiters",
+   "token": "dominos"
+  },
+  "E.ON": {
+   "platform": "ashby",
+   "token": "eon"
+  },
+  "Edison Group": {
+   "platform": "greenhouse",
+   "token": "edison"
+  },
+  "Eli Lilly": {
+   "platform": "ashby",
+   "token": "eli"
+  },
+  "EssilorLuxottica": {
+   "platform": "smartrecruiters",
+   "token": "essilorluxottica"
+  },
+  "General Dynamics": {
+   "platform": "greenhouse",
+   "token": "general"
+  },
+  "Instacart": {
+   "platform": "greenhouse",
+   "token": "instacart"
+  },
+  "Intuitive Surgical": {
+   "platform": "smartrecruiters",
+   "token": "intuitive"
+  },
+  "Kepler Cheuvreux": {
+   "platform": "lever",
+   "token": "kepler"
+  },
+  "L'Oréal": {
+   "platform": "smartrecruiters",
+   "token": "loral"
+  },
+  "LVMH": {
+   "platform": "smartrecruiters",
+   "token": "lvmh"
+  },
+  "Lyft": {
+   "platform": "greenhouse",
+   "token": "lyft"
+  },
+  "Man Group": {
+   "platform": "greenhouse",
+   "token": "mangroup"
+  },
+  "Marshall Wace": {
+   "platform": "greenhouse",
+   "token": "marshallwace"
+  },
+  "Okta": {
+   "platform": "greenhouse",
+   "token": "okta"
+  },
+  "Palantir": {
+   "platform": "lever",
+   "token": "palantir"
+  },
+  "Parker Hannifin": {
+   "platform": "ashby",
+   "token": "parker"
+  },
+  "Ralph Lauren": {
+   "platform": "ashby",
+   "token": "ralph"
+  },
+  "Roblox": {
+   "platform": "greenhouse",
+   "token": "roblox"
+  },
+  "Snowflake": {
+   "platform": "ashby",
+   "token": "snowflake"
+  },
+  "Southwest Airlines": {
+   "platform": "smartrecruiters",
+   "token": "southwest"
+  },
+  "Spotify": {
+   "platform": "lever",
+   "token": "spotify"
+  },
+  "Stifel": {
+   "platform": "smartrecruiters",
+   "token": "stifel"
+  },
+  "Take-Two Interactive": {
+   "platform": "greenhouse",
+   "token": "taketwo"
+  },
+  "Thales": {
+   "platform": "smartrecruiters",
+   "token": "thales"
+  },
+  "Uber": {
+   "platform": "smartrecruiters",
+   "token": "uber"
+  },
+  "Union Pacific": {
+   "platform": "ashby",
+   "token": "union"
+  },
+  "Wayfair": {
+   "platform": "smartrecruiters",
+   "token": "wayfair"
+  },
+  "Western Digital": {
+   "platform": "smartrecruiters",
+   "token": "westerndigital"
+  },
+  "William Blair": {
+   "platform": "greenhouse",
+   "token": "williamblair"
+  },
+  "Zscaler": {
+   "platform": "greenhouse",
+   "token": "zscaler"
+  }
+ },
+ "updated": "2026-12-04T20:26:23.641365+00:00"
+}
