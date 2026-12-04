@@ -1,0 +1,13 @@
+# Independent research houses and boutique investment firms whose public job boards are read directly.
+# board: greenhouse:<token> | lever:<company> | ashby:<org> | smartrecruiters:<id> | (empty = look it up)
+firms:
+  - {name: Edison Group, focus: Independent equity research, stage: Established, hq: London, board: ""}
+  - {name: Hardman & Co, focus: Independent equity research, stage: Boutique, hq: London, board: ""}
+  - {name: Redburn Atlantic, focus: Independent equity research, stage: Established, hq: London, board: ""}
+  - {name: New Street Research, focus: Independent equity research, stage: Boutique, hq: London, board: ""}
+  - {name: Jefferies, focus: Investment bank research, stage: Established, hq: New York, board: ""}
+  - {name: Visible Alpha, focus: Research data, stage: Growth, hq: New York, board: ""}
+  - {name: Tegus, focus: Expert research platform, stage: Growth, hq: Chicago, board: ""}
+  - {name: AlphaSense, focus: Market intelligence, stage: Growth, hq: New York, board: ""}
+  - {name: Third Bridge, focus: Investment research, stage: Growth, hq: London, board: ""}
+  - {name: Quilter Cheviot, focus: Investment management, stage: Established, hq: London, board: ""}

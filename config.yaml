@@ -1,0 +1,57 @@
+# Everything the scraper does can be tuned here. No code changes needed.
+
+# --- When the email arrives -------------------------------------------------
+email_times: ["00:00", "06:00", "12:00", "18:00"]   # every 6 hours from midnight
+email_timezone: Europe/London
+run_lead_minutes: 75            # each run starts this many minutes before its email time
+
+# --- Sources ------------------------------------------------------------------
+sources: [linkedin, efinancialcareers, indeed, google, careers]   # add "government" to enable it
+max_age_days: 5
+linkedin_pages_per_search: 3
+linkedin_experience_levels: [1, 2]          # 1 = internship, 2 = entry level
+linkedin_countries: [United Kingdom, United States, Netherlands, Ireland, Germany, France,
+  Switzerland, Singapore, Hong Kong, United Arab Emirates, India]
+linkedin_countries_per_run: 3
+linkedin_employers_per_run: 10              # target employers searched by name when their careers site is unknown
+indeed_countries: [UK, USA, Netherlands, Ireland, Germany, Singapore, India]
+indeed_countries_per_run: 2
+indeed_results_per_search: 50
+careers_per_run: 60
+source_time_budget_minutes: 25
+description_time_budget_minutes: 20
+
+# --- Filters ------------------------------------------------------------------
+excluded_locations: []            # e.g. ["Russia", "Georgia$"]  ($ = only the last part of the location)
+senior_title_words: [senior, sr, lead, head, director, managing director, md, executive director,
+  vice president, vp, avp, manager, principal, chief, partner, ii, iii, iv]
+exclude_title_words: [investment banking, private equity, equity capital markets, ecm,
+  derivatives, trader, trading, sales, credit, fixed income, real estate, wealth, insurance]
+max_years_experience: 2
+experience_filter: any            # any = also drop "proven experience in..." wording | years_only
+exclude_professional_qualifications: false   # ER ads often say "CFA preferred"
+sponsorship_filter: posting_or_employer      # posting_or_employer | posting_only | lenient
+
+# --- Public sector (off for equity research) --------------------------------------
+government:
+  enabled: false
+  keywords: [Bank of England, Financial Conduct Authority, HM Treasury, Office for National Statistics]
+  titles: [Research Analyst, Economist, Investment Analyst]
+
+# --- Side searches -------------------------------------------------------------
+startups:
+  enabled: true
+  role_areas: [equity research, investment research, investment analysis, research analyst,
+    investment analyst, equity analyst]
+  exclude_title_words: [sales, marketing, engineer, developer]
+  lookups_per_run: 5
+hackathons:
+  enabled: true
+  topic_words: [stock pitch, investment challenge, equity research, cfa research challenge,
+    valuation, finance, investing, trading competition]
+  sources: [devpost, manual]
+
+# --- Output -------------------------------------------------------------------
+email_top_new: 25
+file_prefix: er-jobs
+email_subject: "Equity research jobs"

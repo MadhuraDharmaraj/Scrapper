@@ -1,0 +1,501 @@
+Institution,Sector,Ticker,Exchange,Region
+Apple,Technology,AAPL,NASDAQ,United States
+Microsoft,Technology,MSFT,NASDAQ,United States
+NVIDIA,Semiconductors,NVDA,NASDAQ,United States
+Alphabet,Technology,GOOGL,NASDAQ,United States
+Amazon,Consumer Discretionary,AMZN,NASDAQ,United States
+Meta Platforms,Technology,META,NASDAQ,United States
+Tesla,Consumer Discretionary,TSLA,NASDAQ,United States
+Berkshire Hathaway,Financials,BRK.B,NYSE,United States
+JPMorgan Chase,Financials,JPM,NYSE,United States
+Visa,Financials,V,NYSE,United States
+Mastercard,Financials,MA,NYSE,United States
+UnitedHealth Group,Healthcare,UNH,NYSE,United States
+Johnson & Johnson,Healthcare,JNJ,NYSE,United States
+Eli Lilly,Healthcare,LLY,NYSE,United States
+Procter & Gamble,Consumer Staples,PG,NYSE,United States
+Coca-Cola,Consumer Staples,KO,NYSE,United States
+PepsiCo,Consumer Staples,PEP,NASDAQ,United States
+McDonald's,Consumer Discretionary,MCD,NYSE,United States
+Starbucks,Consumer Discretionary,SBUX,NASDAQ,United States
+Nike,Consumer Discretionary,NKE,NYSE,United States
+Home Depot,Consumer Discretionary,HD,NYSE,United States
+Walmart,Consumer Staples,WMT,NYSE,United States
+Costco,Consumer Staples,COST,NASDAQ,United States
+Target,Consumer Staples,TGT,NYSE,United States
+Lowe's,Consumer Discretionary,LOW,NYSE,United States
+TJX Companies,Consumer Discretionary,TJX,NYSE,United States
+Ross Stores,Consumer Discretionary,ROST,NASDAQ,United States
+Dollar General,Consumer Staples,DG,NYSE,United States
+Dollar Tree,Consumer Staples,DLTR,NASDAQ,United States
+Chipotle Mexican Grill,Consumer Discretionary,CMG,NYSE,United States
+Yum! Brands,Consumer Discretionary,YUM,NYSE,United States
+Domino's Pizza,Consumer Discretionary,DPZ,NYSE,United States
+Airbnb,Consumer Discretionary,ABNB,NASDAQ,United States
+Booking Holdings,Consumer Discretionary,BKNG,NASDAQ,United States
+Marriott International,Consumer Discretionary,MAR,NASDAQ,United States
+Hilton Worldwide,Consumer Discretionary,HLT,NYSE,United States
+Royal Caribbean,Consumer Discretionary,RCL,NYSE,United States
+Carnival,Consumer Discretionary,CCL,NYSE,United States
+Delta Air Lines,Industrials,DAL,NYSE,United States
+United Airlines,Industrials,UAL,NASDAQ,United States
+American Airlines,Industrials,AAL,NASDAQ,United States
+Southwest Airlines,Industrials,LUV,NYSE,United States
+FedEx,Industrials,FDX,NYSE,United States
+UPS,Industrials,UPS,NYSE,United States
+Union Pacific,Industrials,UNP,NYSE,United States
+CSX,Industrials,CSX,NASDAQ,United States
+Norfolk Southern,Industrials,NSC,NYSE,United States
+Ryder System,Industrials,R,NYSE,United States
+Caterpillar,Industrials,CAT,NYSE,United States
+Deere,Industrials,DE,NYSE,United States
+Cummins,Industrials,CMI,NYSE,United States
+PACCAR,Industrials,PCAR,NASDAQ,United States
+Boeing,Industrials,BA,NYSE,United States
+Lockheed Martin,Industrials,LMT,NYSE,United States
+RTX,Industrials,RTX,NYSE,United States
+Northrop Grumman,Industrials,NOC,NYSE,United States
+General Dynamics,Industrials,GD,NYSE,United States
+L3Harris Technologies,Industrials,LHX,NYSE,United States
+Honeywell,Industrials,HON,NASDAQ,United States
+3M,Industrials,MMM,NYSE,United States
+GE Aerospace,Industrials,GE,NYSE,United States
+Emerson Electric,Industrials,EMR,NYSE,United States
+Eaton,Industrials,ETN,NYSE,United States
+Parker Hannifin,Industrials,PH,NYSE,United States
+Illinois Tool Works,Industrials,ITW,NYSE,United States
+Danaher,Healthcare,DHR,NYSE,United States
+Thermo Fisher Scientific,Healthcare,TMO,NYSE,United States
+Abbott Laboratories,Healthcare,ABT,NYSE,United States
+Medtronic,Healthcare,MDT,NYSE,United States
+Stryker,Healthcare,SYK,NYSE,United States
+Intuitive Surgical,Healthcare,ISRG,NASDAQ,United States
+Edwards Lifesciences,Healthcare,EW,NYSE,United States
+Becton Dickinson,Healthcare,BDX,NYSE,United States
+Boston Scientific,Healthcare,BSX,NYSE,United States
+Zimmer Biomet,Healthcare,ZBH,NYSE,United States
+Merck & Co.,Healthcare,MRK,NYSE,United States
+Pfizer,Healthcare,PFE,NYSE,United States
+AbbVie,Healthcare,ABBV,NYSE,United States
+Bristol-Myers Squibb,Healthcare,BMY,NYSE,United States
+Amgen,Healthcare,AMGN,NASDAQ,United States
+Gilead Sciences,Healthcare,GILD,NASDAQ,United States
+Vertex Pharmaceuticals,Healthcare,VRTX,NASDAQ,United States
+Regeneron,Healthcare,REGN,NASDAQ,United States
+Moderna,Healthcare,MRNA,NASDAQ,United States
+BioNTech,Healthcare,BNTX,NASDAQ,United States
+CVS Health,Healthcare,CVS,NYSE,United States
+Cigna,Healthcare,CI,NYSE,United States
+Elevance Health,Healthcare,ELV,NYSE,United States
+Humana,Healthcare,HUM,NYSE,United States
+Centene,Healthcare,CNC,NYSE,United States
+Molina Healthcare,Healthcare,MOH,NYSE,United States
+Bank of America,Financials,BAC,NYSE,United States
+Wells Fargo,Financials,WFC,NYSE,United States
+Citigroup,Financials,C,NYSE,United States
+Morgan Stanley,Financials,MS,NYSE,United States
+Goldman Sachs,Financials,GS,NYSE,United States
+U.S. Bancorp,Financials,USB,NYSE,United States
+PNC Financial Services,Financials,PNC,NYSE,United States
+Truist Financial,Financials,TFC,NYSE,United States
+Charles Schwab,Financials,SCHW,NYSE,United States
+BlackRock,Financials,BLK,NYSE,United States
+Blackstone,Financials,BX,NYSE,United States
+KKR,Financials,KKR,NYSE,United States
+Apollo Global Management,Financials,APO,NYSE,United States
+Ares Management,Financials,ARES,NASDAQ,United States
+T. Rowe Price,Financials,TROW,NASDAQ,United States
+Franklin Resources,Financials,BEN,NYSE,United States
+State Street,Financials,STT,NYSE,United States
+Northern Trust,Financials,NTRS,NASDAQ,United States
+Progressive,Financials,PGR,NYSE,United States
+Chubb,Financials,CB,NYSE,United States
+Travelers,Financials,TRV,NYSE,United States
+Allstate,Financials,ALL,NYSE,United States
+Aon,Financials,AON,NYSE,United States
+Marsh & McLennan,Financials,MMC,NYSE,United States
+Verizon,Communication Services,VZ,NYSE,United States
+AT&T,Communication Services,T,NYSE,United States
+T-Mobile US,Communication Services,TMUS,NASDAQ,United States
+Comcast,Communication Services,CMCSA,NASDAQ,United States
+Charter Communications,Communication Services,CHTR,NASDAQ,United States
+Walt Disney,Communication Services,DIS,NYSE,United States
+Netflix,Communication Services,NFLX,NASDAQ,United States
+Warner Bros. Discovery,Communication Services,WBD,NASDAQ,United States
+Paramount Global,Communication Services,PARA,NASDAQ,United States
+Live Nation,Communication Services,LYV,NYSE,United States
+Spotify,Communication Services,SPOT,NYSE,United States
+Electronic Arts,Communication Services,EA,NASDAQ,United States
+Take-Two Interactive,Communication Services,TTWO,NASDAQ,United States
+Roblox,Communication Services,RBLX,NYSE,United States
+Unity Software,Technology,U,NYSE,United States
+Adobe,Technology,ADBE,NASDAQ,United States
+Salesforce,Technology,CRM,NYSE,United States
+Oracle,Technology,ORCL,NYSE,United States
+ServiceNow,Technology,NOW,NYSE,United States
+Workday,Technology,WDAY,NASDAQ,United States
+Intuit,Technology,INTU,NASDAQ,United States
+Autodesk,Technology,ADSK,NASDAQ,United States
+Synopsys,Technology,SNPS,NASDAQ,United States
+Cadence Design Systems,Technology,CDNS,NASDAQ,United States
+Ansys,Technology,ANSS,NASDAQ,United States
+Palantir,Technology,PLTR,NASDAQ,United States
+Snowflake,Technology,SNOW,NYSE,United States
+Datadog,Technology,DDOG,NASDAQ,United States
+CrowdStrike,Technology,CRWD,NASDAQ,United States
+Palo Alto Networks,Technology,PANW,NASDAQ,United States
+Fortinet,Technology,FTNT,NASDAQ,United States
+Zscaler,Technology,ZS,NASDAQ,United States
+Cloudflare,Technology,NET,NYSE,United States
+Okta,Technology,OKTA,NASDAQ,United States
+Zoom,Technology,ZM,NASDAQ,United States
+DocuSign,Technology,DOCU,NASDAQ,United States
+Atlassian,Technology,TEAM,NASDAQ,United States
+Shopify,Technology,SHOP,NYSE,United States
+Uber,Technology,UBER,NYSE,United States
+Lyft,Technology,LYFT,NASDAQ,United States
+DoorDash,Technology,DASH,NASDAQ,United States
+Instacart,Technology,CART,NASDAQ,United States
+eBay,Consumer Discretionary,EBAY,NASDAQ,United States
+Etsy,Consumer Discretionary,ETSY,NASDAQ,United States
+Chewy,Consumer Discretionary,CHWY,NYSE,United States
+Wayfair,Consumer Discretionary,W,NYSE,United States
+Best Buy,Consumer Discretionary,BBY,NYSE,United States
+Ulta Beauty,Consumer Discretionary,ULTA,NASDAQ,United States
+Bath & Body Works,Consumer Discretionary,BBWI,NYSE,United States
+Lululemon,Consumer Discretionary,LULU,NASDAQ,United States
+Abercrombie & Fitch,Consumer Discretionary,ANF,NYSE,United States
+Ralph Lauren,Consumer Discretionary,RL,NYSE,United States
+Tapestry,Consumer Discretionary,TPR,NYSE,United States
+PVH,Consumer Discretionary,PVH,NYSE,United States
+VF Corporation,Consumer Discretionary,VFC,NYSE,United States
+Levi Strauss,Consumer Discretionary,LEVI,NYSE,United States
+Under Armour,Consumer Discretionary,UAA,NYSE,United States
+Skechers,Consumer Discretionary,SKX,NYSE,United States
+Deckers Outdoor,Consumer Discretionary,DECK,NYSE,United States
+Crocs,Consumer Discretionary,CROX,NASDAQ,United States
+Texas Instruments,Semiconductors,TXN,NASDAQ,United States
+Analog Devices,Semiconductors,ADI,NASDAQ,United States
+Intel,Semiconductors,INTC,NASDAQ,United States
+AMD,Semiconductors,AMD,NASDAQ,United States
+Qualcomm,Semiconductors,QCOM,NASDAQ,United States
+Broadcom,Semiconductors,AVGO,NASDAQ,United States
+Marvell Technology,Semiconductors,MRVL,NASDAQ,United States
+Micron Technology,Semiconductors,MU,NASDAQ,United States
+Western Digital,Technology,WDC,NASDAQ,United States
+Seagate Technology,Technology,STX,NASDAQ,United States
+Applied Materials,Semiconductors,AMAT,NASDAQ,United States
+Lam Research,Semiconductors,LRCX,NASDAQ,United States
+KLA,Semiconductors,KLAC,NASDAQ,United States
+Teradyne,Technology,TER,NASDAQ,United States
+Entegris,Technology,ENTG,NASDAQ,United States
+ON Semiconductor,Semiconductors,ON,NASDAQ,United States
+NXP Semiconductors,Semiconductors,NXPI,NASDAQ,United States
+Qorvo,Semiconductors,QRVO,NASDAQ,United States
+Skyworks Solutions,Semiconductors,SWKS,NASDAQ,United States
+Arista Networks,Technology,ANET,NYSE,United States
+Cisco Systems,Technology,CSCO,NASDAQ,United States
+Ciena,Technology,CIEN,NYSE,United States
+F5,Technology,FFIV,NASDAQ,United States
+Motorola Solutions,Technology,MSI,NYSE,United States
+Corning,Technology,GLW,NYSE,United States
+ASML,Technology,ASML,Euronext Amsterdam,Europe
+SAP,Technology,SAP,XETRA,Europe
+Siemens,Industrials,SIE,XETRA,Europe
+Siemens Energy,Industrials,ENR,XETRA,Europe
+Siemens Healthineers,Healthcare,SHL,XETRA,Europe
+Volkswagen,Consumer Discretionary,VOW3,XETRA,Europe
+BMW,Consumer Discretionary,BMW,XETRA,Europe
+Mercedes-Benz,Consumer Discretionary,MBG,XETRA,Europe
+Porsche,Consumer Discretionary,P911,XETRA,Europe
+Allianz,Financials,ALV,XETRA,Europe
+Munich Re,Financials,MUV2,XETRA,Europe
+Deutsche Bank,Financials,DBK,XETRA,Europe
+Commerzbank,Financials,CBK,XETRA,Europe
+Deutsche Börse,Financials,DB1,XETRA,Europe
+BASF,Materials,BAS,XETRA,Europe
+Bayer,Healthcare,BAYN,XETRA,Europe
+Merck KGaA,Healthcare,MRK,XETRA,Europe
+Fresenius,Healthcare,FRE,XETRA,Europe
+Fresenius Medical Care,Healthcare,FME,XETRA,Europe
+Henkel,Consumer Staples,HEN3,XETRA,Europe
+Beiersdorf,Consumer Staples,BEI,XETRA,Europe
+Adidas,Consumer Discretionary,ADS,XETRA,Europe
+Puma,Consumer Discretionary,PUM,XETRA,Europe
+Zalando,Consumer Discretionary,ZAL,XETRA,Europe
+Delivery Hero,Consumer Discretionary,DHER,XETRA,Europe
+Infineon Technologies,Semiconductors,IFX,XETRA,Europe
+Continental,Consumer Discretionary,CON,XETRA,Europe
+Rheinmetall,Industrials,RHM,XETRA,Europe
+Thyssenkrupp,Materials,TKA,XETRA,Europe
+E.ON,Utilities,EOAN,XETRA,Europe
+RWE,Utilities,RWE,XETRA,Europe
+Uniper,Utilities,UN01,XETRA,Europe
+Linde,Materials,LIN,NASDAQ,Europe
+TotalEnergies,Energy,TTE,Euronext Paris,Europe
+Air Liquide,Materials,AI,Euronext Paris,Europe
+L'Oréal,Consumer Staples,OR,Euronext Paris,Europe
+LVMH,Consumer Discretionary,MC,Euronext Paris,Europe
+Hermès,Consumer Discretionary,RMS,Euronext Paris,Europe
+Kering,Consumer Discretionary,KER,Euronext Paris,Europe
+Pernod Ricard,Consumer Staples,RI,Euronext Paris,Europe
+Danone,Consumer Staples,BN,Euronext Paris,Europe
+Carrefour,Consumer Staples,CA,Euronext Paris,Europe
+AXA,Financials,CS,Euronext Paris,Europe
+BNP Paribas,Financials,BNP,Euronext Paris,Europe
+Société Générale,Financials,GLE,Euronext Paris,Europe
+Crédit Agricole,Financials,ACA,Euronext Paris,Europe
+Airbus,Industrials,AIR,Euronext Paris,Europe
+Safran,Industrials,SAF,Euronext Paris,Europe
+Thales,Industrials,HO,Euronext Paris,Europe
+Dassault Systèmes,Technology,DSY,Euronext Paris,Europe
+Capgemini,Technology,CAP,Euronext Paris,Europe
+Schneider Electric,Industrials,SU,Euronext Paris,Europe
+Legrand,Industrials,LR,Euronext Paris,Europe
+Michelin,Consumer Discretionary,ML,Euronext Paris,Europe
+Valeo,Consumer Discretionary,VIE,Euronext Paris,Europe
+Sanofi,Healthcare,SAN,Euronext Paris,Europe
+EssilorLuxottica,Healthcare,EL,Euronext Paris,Europe
+Publicis,Communication Services,PUB,Euronext Paris,Europe
+Orange,Communication Services,ORA,Euronext Paris,Europe
+Veolia,Utilities,VIE,Euronext Paris,Europe
+Nestlé,Consumer Staples,NESN,SIX,Europe
+Novartis,Healthcare,NOVN,SIX,Europe
+Roche,Healthcare,ROG,SIX,Europe
+Zurich Insurance,Financials,ZURN,SIX,Europe
+UBS Group,Financials,UBSG,SIX,Europe
+ABB,Industrials,ABBN,SIX,Europe
+Richemont,Consumer Discretionary,CFR,SIX,Europe
+Swatch Group,Consumer Discretionary,UHR,SIX,Europe
+Logitech,Technology,LOGN,SIX,Europe
+Sika,Materials,SIKA,SIX,Europe
+Lonza,Healthcare,LONN,SIX,Europe
+Partners Group,Financials,PGHN,SIX,Europe
+EFG International,Financials,EFGN,SIX,Europe
+HSBC,Financials,HSBA,LSE,Europe
+Barclays,Financials,BARC,LSE,Europe
+Lloyds Banking Group,Financials,LLOY,LSE,Europe
+NatWest,Financials,NWG,LSE,Europe
+Standard Chartered,Financials,STAN,LSE,Europe
+Prudential,Financials,PRU,LSE,Europe
+Legal & General,Financials,LGEN,LSE,Europe
+Aviva,Financials,AV.,LSE,Europe
+BP,Energy,BP,LSE,Europe
+Shell,Energy,SHEL,LSE,Europe
+AstraZeneca,Healthcare,AZN,LSE,Europe
+GSK,Healthcare,GSK,LSE,Europe
+Unilever,Consumer Staples,ULVR,LSE,Europe
+Diageo,Consumer Staples,DGE,LSE,Europe
+British American Tobacco,Consumer Staples,BATS,LSE,Europe
+Reckitt,Consumer Staples,RKT,LSE,Europe
+Tesco,Consumer Staples,TSCO,LSE,Europe
+J Sainsbury,Consumer Staples,SBRY,LSE,Europe
+Marks & Spencer,Consumer Discretionary,M&S,LSE,Europe
+Next,Consumer Discretionary,NXT,LSE,Europe
+ASOS,Consumer Discretionary,ASC,LSE,Europe
+Burberry,Consumer Discretionary,BRBY,LSE,Europe
+Rolls-Royce,Industrials,RR.,LSE,Europe
+BAE Systems,Industrials,BA.,LSE,Europe
+Melrose Industries,Industrials,MRO,LSE,Europe
+RELX,Communication Services,REL,LSE,Europe
+Experian,Industrials,EXPN,LSE,Europe
+London Stock Exchange Group,Financials,LSEG,LSE,Europe
+Hargreaves Lansdown,Financials,HL.,LSE,Europe
+National Grid,Utilities,NG.,LSE,Europe
+SSE,Utilities,SSE,LSE,Europe
+Centrica,Energy,CNA,LSE,Europe
+National Express,Industrials,NEX,LSE,Europe
+easyJet,Industrials,EZJ,LSE,Europe
+International Airlines Group,Industrials,IAG,LSE,Europe
+WPP,Communication Services,WPP,LSE,Europe
+Pearson,Communication Services,PSON,LSE,Europe
+Sage Group,Technology,SGE,LSE,Europe
+Arm Holdings,Semiconductors,ARM,NASDAQ,Europe
+Adyen,Financials,ADYEN,Euronext Amsterdam,Europe
+Prosus,Technology,PRX,Euronext Amsterdam,Europe
+Philips,Healthcare,PHIA,Euronext Amsterdam,Europe
+Heineken,Consumer Staples,HEIA,Euronext Amsterdam,Europe
+ING Group,Financials,INGA,Euronext Amsterdam,Europe
+ABN AMRO,Financials,ABN,Euronext Amsterdam,Europe
+Ahold Delhaize,Consumer Staples,AD,Euronext Amsterdam,Europe
+Wolters Kluwer,Industrials,WKL,Euronext Amsterdam,Europe
+TomTom,Technology,TOM2,Euronext Amsterdam,Europe
+Novo Nordisk,Healthcare,NOVO-B,Nasdaq Copenhagen,Europe
+Carlsberg,Consumer Staples,CARL-B,Nasdaq Copenhagen,Europe
+A.P. Moller-Maersk,Industrials,MAERSK-B,Nasdaq Copenhagen,Europe
+DSV,Industrials,DSV,Nasdaq Copenhagen,Europe
+Vestas Wind Systems,Industrials,VWS,Nasdaq Copenhagen,Europe
+Ørsted,Utilities,ORSTED,Nasdaq Copenhagen,Europe
+Pandora,Consumer Discretionary,PNDORA,Nasdaq Copenhagen,Europe
+Ericsson,Technology,ERIC-B,Nasdaq Stockholm,Europe
+Volvo,Industrials,VOLV-B,Nasdaq Stockholm,Europe
+Atlas Copco,Industrials,ATCO-A,Nasdaq Stockholm,Europe
+H&M,Consumer Discretionary,H&M-B,Nasdaq Stockholm,Europe
+Electrolux,Consumer Discretionary,ELUX-B,Nasdaq Stockholm,Europe
+Assa Abloy,Industrials,ASSA-B,Nasdaq Stockholm,Europe
+Investor AB,Financials,INVE-B,Nasdaq Stockholm,Europe
+SEB,Financials,SEB-A,Nasdaq Stockholm,Europe
+Nordea Bank,Financials,NDA,Nasdaq Helsinki,Europe
+Nokia,Technology,NOKIA,Nasdaq Helsinki,Europe
+Kone,Industrials,KONE,Nasdaq Helsinki,Europe
+Neste,Energy,NESTE,Nasdaq Helsinki,Europe
+Sampo,Financials,SAMPO,Nasdaq Helsinki,Europe
+DNB,Financials,DNB,Oslo Børs,Europe
+Equinor,Energy,EQNR,Oslo Børs,Europe
+Norsk Hydro,Materials,NHY,Oslo Børs,Europe
+Telenor,Communication Services,TEL,Oslo Børs,Europe
+Yara International,Materials,YAR,Oslo Børs,Europe
+Enel,Utilities,ENEL,Borsa Italiana,Europe
+Intesa Sanpaolo,Financials,ISP,Borsa Italiana,Europe
+UniCredit,Financials,UCG,Borsa Italiana,Europe
+Ferrari,Consumer Discretionary,RACE,NYSE,Europe
+Stellantis,Consumer Discretionary,STLA,NYSE,Europe
+Eni,Energy,E,Borsa Italiana,Europe
+Moncler,Consumer Discretionary,MONC,Borsa Italiana,Europe
+Prada,Consumer Discretionary,1913,HKEX,Europe
+Banco Santander,Financials,SAN,BME,Europe
+BBVA,Financials,BBVA,BME,Europe
+Iberdrola,Utilities,IBE,BME,Europe
+Repsol,Energy,REP,BME,Europe
+Inditex,Consumer Discretionary,ITX,BME,Europe
+Telefónica,Communication Services,TE,BME,Europe
+Amadeus IT Group,Technology,AMS,BME,Europe
+Grifols,Healthcare,GRF,BME,Europe
+Ferrovial,Industrials,FER,BME,Europe
+AB InBev,Consumer Staples,BUD,Euronext Brussels,Europe
+KBC Group,Financials,KBC,Euronext Brussels,Europe
+UCB,Healthcare,UCB,Euronext Brussels,Europe
+Solvay,Materials,SOLB,Euronext Brussels,Europe
+Adecco,Industrials,ADEN,SIX,Europe
+SGS,Industrials,SGSN,SIX,Europe
+Schindler,Industrials,SCHN,SIX,Europe
+Kuehne+Nagel,Industrials,KNIN,SIX,Europe
+Toyota Motor,Consumer Discretionary,7203,TSE,Asia-Pacific and Emerging Markets
+Sony Group,Technology,6758,TSE,Asia-Pacific and Emerging Markets
+Keyence,Technology,6861,TSE,Asia-Pacific and Emerging Markets
+Fast Retailing,Consumer Discretionary,9983,TSE,Asia-Pacific and Emerging Markets
+SoftBank Group,Technology,9984,TSE,Asia-Pacific and Emerging Markets
+Mitsubishi UFJ Financial Group,Financials,8306,TSE,Asia-Pacific and Emerging Markets
+Sumitomo Mitsui Financial Group,Financials,8311,TSE,Asia-Pacific and Emerging Markets
+Honda Motor,Consumer Discretionary,7267,TSE,Asia-Pacific and Emerging Markets
+Nissan Motor,Consumer Discretionary,7201,TSE,Asia-Pacific and Emerging Markets
+Denso,Consumer Discretionary,6902,TSE,Asia-Pacific and Emerging Markets
+Panasonic Holdings,Technology,6752,TSE,Asia-Pacific and Emerging Markets
+Canon,Technology,7751,TSE,Asia-Pacific and Emerging Markets
+Olympus,Healthcare,7733,TSE,Asia-Pacific and Emerging Markets
+Takeda Pharmaceutical,Healthcare,4502,TSE,Asia-Pacific and Emerging Markets
+Astellas Pharma,Healthcare,4503,TSE,Asia-Pacific and Emerging Markets
+Daiichi Sankyo,Healthcare,4568,TSE,Asia-Pacific and Emerging Markets
+Shiseido,Consumer Staples,4911,TSE,Asia-Pacific and Emerging Markets
+Kao,Consumer Staples,4452,TSE,Asia-Pacific and Emerging Markets
+Seven & i Holdings,Consumer Staples,3382,TSE,Asia-Pacific and Emerging Markets
+AEON,Consumer Staples,8267,TSE,Asia-Pacific and Emerging Markets
+East Japan Railway,Industrials,9020,TSE,Asia-Pacific and Emerging Markets
+ANA Holdings,Industrials,9202,TSE,Asia-Pacific and Emerging Markets
+Japan Airlines,Industrials,9201,TSE,Asia-Pacific and Emerging Markets
+Nippon Steel,Materials,5401,TSE,Asia-Pacific and Emerging Markets
+JFE Holdings,Materials,5411,TSE,Asia-Pacific and Emerging Markets
+Shin-Etsu Chemical,Materials,4063,TSE,Asia-Pacific and Emerging Markets
+Mitsubishi Chemical Group,Materials,4188,TSE,Asia-Pacific and Emerging Markets
+Tokyo Electron,Technology,8035,TSE,Asia-Pacific and Emerging Markets
+Advantest,Technology,6857,TSE,Asia-Pacific and Emerging Markets
+Lasertec,Technology,6920,TSE,Asia-Pacific and Emerging Markets
+Murata Manufacturing,Technology,6981,TSE,Asia-Pacific and Emerging Markets
+TDK,Technology,6762,TSE,Asia-Pacific and Emerging Markets
+Kyocera,Technology,6973,TSE,Asia-Pacific and Emerging Markets
+FANUC,Industrials,6954,TSE,Asia-Pacific and Emerging Markets
+Mitsubishi Electric,Industrials,6503,TSE,Asia-Pacific and Emerging Markets
+Hitachi,Industrials,6501,TSE,Asia-Pacific and Emerging Markets
+Fujitsu,Technology,6702,TSE,Asia-Pacific and Emerging Markets
+NEC,Technology,6701,TSE,Asia-Pacific and Emerging Markets
+Nippon Telegraph & Telephone,Communication Services,9432,TSE,Asia-Pacific and Emerging Markets
+KDDI,Communication Services,9433,TSE,Asia-Pacific and Emerging Markets
+SoftBank Corp,Communication Services,9434,TSE,Asia-Pacific and Emerging Markets
+Rakuten,Technology,4755,TSE,Asia-Pacific and Emerging Markets
+Recruit Holdings,Industrials,6098,TSE,Asia-Pacific and Emerging Markets
+M3,Healthcare,2413,TSE,Asia-Pacific and Emerging Markets
+Daiwa House Industry,Industrials,1925,TSE,Asia-Pacific and Emerging Markets
+Mitsubishi Estate,Real Estate,8802,TSE,Asia-Pacific and Emerging Markets
+Mitsui Fudosan,Real Estate,8801,TSE,Asia-Pacific and Emerging Markets
+Central Japan Railway,Industrials,9022,TSE,Asia-Pacific and Emerging Markets
+Kawasaki Heavy Industries,Industrials,7012,TSE,Asia-Pacific and Emerging Markets
+Subaru,Consumer Discretionary,7270,TSE,Asia-Pacific and Emerging Markets
+Mazda Motor,Consumer Discretionary,7261,TSE,Asia-Pacific and Emerging Markets
+Suzuki Motor,Consumer Discretionary,7269,TSE,Asia-Pacific and Emerging Markets
+Isuzu Motors,Consumer Discretionary,7202,TSE,Asia-Pacific and Emerging Markets
+Kubota,Industrials,6326,TSE,Asia-Pacific and Emerging Markets
+Komatsu,Industrials,6301,TSE,Asia-Pacific and Emerging Markets
+Bridgestone,Consumer Discretionary,5108,TSE,Asia-Pacific and Emerging Markets
+Asahi Group Holdings,Consumer Staples,2502,TSE,Asia-Pacific and Emerging Markets
+Kirin Holdings,Consumer Staples,2503,TSE,Asia-Pacific and Emerging Markets
+Suntory Beverage & Food,Consumer Staples,2587,TSE,Asia-Pacific and Emerging Markets
+Nintendo,Communication Services,7974,TSE,Asia-Pacific and Emerging Markets
+Capcom,Communication Services,9697,TSE,Asia-Pacific and Emerging Markets
+Bandai Namco,Communication Services,7832,TSE,Asia-Pacific and Emerging Markets
+Sega Sammy,Communication Services,6460,TSE,Asia-Pacific and Emerging Markets
+Nidec,Industrials,6594,TSE,Asia-Pacific and Emerging Markets
+Daikin Industries,Industrials,6367,TSE,Asia-Pacific and Emerging Markets
+Toto,Industrials,5332,TSE,Asia-Pacific and Emerging Markets
+Ryohin Keikaku,Consumer Discretionary,7453,TSE,Asia-Pacific and Emerging Markets
+Nitori Holdings,Consumer Discretionary,9843,TSE,Asia-Pacific and Emerging Markets
+CyberAgent,Communication Services,4751,TSE,Asia-Pacific and Emerging Markets
+DeNA,Communication Services,2432,TSE,Asia-Pacific and Emerging Markets
+Japan Exchange Group,Financials,8697,TSE,Asia-Pacific and Emerging Markets
+Nomura Holdings,Financials,8604,TSE,Asia-Pacific and Emerging Markets
+Daiwa Securities,Financials,8601,TSE,Asia-Pacific and Emerging Markets
+Mizuho Financial Group,Financials,8411,TSE,Asia-Pacific and Emerging Markets
+Resona Holdings,Financials,8308,TSE,Asia-Pacific and Emerging Markets
+Sompo Holdings,Financials,8630,TSE,Asia-Pacific and Emerging Markets
+Tokio Marine Holdings,Financials,8766,TSE,Asia-Pacific and Emerging Markets
+MS&AD Insurance,Financials,8725,TSE,Asia-Pacific and Emerging Markets
+Japan Post Holdings,Industrials,6178,TSE,Asia-Pacific and Emerging Markets
+Shionogi,Healthcare,4507,TSE,Asia-Pacific and Emerging Markets
+Eisai,Healthcare,4523,TSE,Asia-Pacific and Emerging Markets
+Chugai Pharmaceutical,Healthcare,4519,TSE,Asia-Pacific and Emerging Markets
+Otsuka Holdings,Healthcare,4578,TSE,Asia-Pacific and Emerging Markets
+Terumo,Healthcare,4543,TSE,Asia-Pacific and Emerging Markets
+Hoya,Healthcare,7741,TSE,Asia-Pacific and Emerging Markets
+Nikon,Technology,7731,TSE,Asia-Pacific and Emerging Markets
+Fujifilm,Technology,4901,TSE,Asia-Pacific and Emerging Markets
+Ricoh,Technology,7752,TSE,Asia-Pacific and Emerging Markets
+Brother Industries,Technology,6448,TSE,Asia-Pacific and Emerging Markets
+Yamaha Motor,Consumer Discretionary,7272,TSE,Asia-Pacific and Emerging Markets
+Tencent,Technology,0700,HKEX,Asia-Pacific and Emerging Markets
+Alibaba Group,Consumer Discretionary,9988,HKEX,Asia-Pacific and Emerging Markets
+Meituan,Consumer Discretionary,3690,HKEX,Asia-Pacific and Emerging Markets
+JD.com,Consumer Discretionary,9618,HKEX,Asia-Pacific and Emerging Markets
+PDD Holdings,Consumer Discretionary,PDD,NASDAQ,Asia-Pacific and Emerging Markets
+Baidu,Technology,BIDU,NASDAQ,Asia-Pacific and Emerging Markets
+NetEase,Communication Services,NTES,NASDAQ,Asia-Pacific and Emerging Markets
+Trip.com,Consumer Discretionary,TCOM,NASDAQ,Asia-Pacific and Emerging Markets
+BYD,Consumer Discretionary,1211,HKEX,Asia-Pacific and Emerging Markets
+Li Auto,Consumer Discretionary,LI,NASDAQ,Asia-Pacific and Emerging Markets
+NIO,Consumer Discretionary,NIO,NYSE,Asia-Pacific and Emerging Markets
+XPeng,Consumer Discretionary,XPEV,NYSE,Asia-Pacific and Emerging Markets
+CATL,Industrials,300750,SZSE,Asia-Pacific and Emerging Markets
+Midea Group,Consumer Discretionary,000333,SZSE,Asia-Pacific and Emerging Markets
+Gree Electric,Consumer Discretionary,000651,SZSE,Asia-Pacific and Emerging Markets
+Haier Smart Home,Consumer Discretionary,600690,SSE,Asia-Pacific and Emerging Markets
+China Mobile,Communication Services,0941,HKEX,Asia-Pacific and Emerging Markets
+China Telecom,Communication Services,0728,HKEX,Asia-Pacific and Emerging Markets
+China Unicom,Communication Services,0762,HKEX,Asia-Pacific and Emerging Markets
+ICBC,Financials,1398,HKEX,Asia-Pacific and Emerging Markets
+China Construction Bank,Financials,0939,HKEX,Asia-Pacific and Emerging Markets
+Agricultural Bank of China,Financials,1288,HKEX,Asia-Pacific and Emerging Markets
+Bank of China,Financials,3988,HKEX,Asia-Pacific and Emerging Markets
+Ping An Insurance,Financials,2318,HKEX,Asia-Pacific and Emerging Markets
+China Life Insurance,Financials,2628,HKEX,Asia-Pacific and Emerging Markets
+AIA Group,Financials,1299,HKEX,Asia-Pacific and Emerging Markets
+Geely Automobile,Consumer Discretionary,0175,HKEX,Asia-Pacific and Emerging Markets
+Great Wall Motor,Consumer Discretionary,2333,HKEX,Asia-Pacific and Emerging Markets
+SMIC,Semiconductors,0981,HKEX,Asia-Pacific and Emerging Markets
+Hua Hong Semiconductor,Semiconductors,1347,HKEX,Asia-Pacific and Emerging Markets
+TSMC,Semiconductors,TSM,NYSE,Asia-Pacific and Emerging Markets
+MediaTek,Semiconductors,2454,TWSE,Asia-Pacific and Emerging Markets
+Hon Hai Precision / Foxconn,Technology,2317,TWSE,Asia-Pacific and Emerging Markets
+Quanta Computer,Technology,2382,TWSE,Asia-Pacific and Emerging Markets
+Delta Electronics,Technology,2308,TWSE,Asia-Pacific and Emerging Markets
+Samsung Electronics,Technology,005930,KRX,Asia-Pacific and Emerging Markets
+SK Hynix,Semiconductors,000660,KRX,Asia-Pacific and Emerging Markets
+Hyundai Motor,Consumer Discretionary,005380,KRX,Asia-Pacific and Emerging Markets
+Reliance Industries,Energy,RELIANCE,NSE,Asia-Pacific and Emerging Markets

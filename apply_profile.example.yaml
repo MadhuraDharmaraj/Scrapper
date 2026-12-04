@@ -1,0 +1,12 @@
+# Fields the apply-assistant Claude skill needs. Keep real answers in the private skill, NOT in this repo.
+name: <FILL IN>
+email: <FILL IN>
+phone: <FILL IN>
+location: <FILL IN>
+right_to_work: <FILL IN>
+needs_sponsorship: <FILL IN>
+notice_period: <FILL IN>
+salary_expectation: <FILL IN>
+education: <FILL IN>
+linkedin_url: <FILL IN>
+equal_opportunities_policy: <FILL IN>

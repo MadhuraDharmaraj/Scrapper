@@ -1,0 +1,5 @@
+# Manual careers sites always win over discovery.
+sites: {}
+#  Example Firm: {platform: greenhouse, token: examplefirm}
+#  Other Firm:   {platform: lever, token: otherfirm}
+exclude: []    # employer names whose discovered site is wrong

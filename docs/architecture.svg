@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1160" width="960" height="1160" font-family="Helvetica, Arial, sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#44546A"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#44546A;stroke-width:1.4}
+      .trig{fill:#EAF1FB;stroke:#2F5597}
+      .src{fill:#FFF4E5;stroke:#C55A11}
+      .side{fill:#FDF0F0;stroke:#B04040}
+      .step{fill:#F2F2F2;stroke:#44546A}
+      .store{fill:#E2EFDA;stroke:#548235}
+      .out{fill:#1F3864;stroke:#1F3864}
+      .ai{fill:#FBF3E4;stroke:#B07A1E}
+      .weekly{fill:#F3E8F8;stroke:#7030A0}
+      .heal{fill:#E8F6F6;stroke:#2E7D7D}
+      .h{font-weight:bold;font-size:14px;fill:#1F1F1F}
+      .s{font-size:11.5px;fill:#404040}
+      .w{fill:#fff}
+      .lane{font-size:12px;font-weight:bold;fill:#7F7F7F;letter-spacing:1px}
+      line,path.l{stroke:#44546A;stroke-width:1.5;fill:none}
+      .dash{stroke-dasharray:5 4}
+    </style>
+  </defs>
+  <rect width="960" height="1160" fill="#fff"/>
+
+  <!-- Lane 1: triggers -->
+  <text x="20" y="24" class="lane">1 · WHEN IT RUNS (GitHub Actions: scrape.yml)</text>
+  <rect class="box trig" rx="8" x="20" y="36" width="270" height="62"/>
+  <text x="155" y="60" text-anchor="middle" class="h">Hourly cron</text>
+  <text x="155" y="80" text-anchor="middle" class="s">backup: catches any missed slot</text>
+
+  <rect class="box trig" rx="8" x="345" y="36" width="270" height="62"/>
+  <text x="480" y="60" text-anchor="middle" class="h">Timer job (self-chaining)</text>
+  <text x="480" y="80" text-anchor="middle" class="s">sleeps to next slot, then starts next run</text>
+
+  <rect class="box trig" rx="8" x="670" y="36" width="270" height="62"/>
+  <text x="805" y="60" text-anchor="middle" class="h">Manual “Run workflow”</text>
+  <text x="805" y="80" text-anchor="middle" class="s">always runs; can skip the email (dry run)</text>
+
+  <rect class="box trig" rx="8" x="250" y="126" width="460" height="62"/>
+  <text x="480" y="150" text-anchor="middle" class="h">Is an email due?  (schedule.py due)</text>
+  <text x="480" y="170" text-anchor="middle" class="s">email_times in config.yaml · run starts run_lead_minutes early</text>
+  <path class="l" d="M155,98 V112 H400 V126" marker-end="url(#a)"/>
+  <line x1="480" y1="98" x2="480" y2="126" marker-end="url(#a)"/>
+  <path class="l" d="M805,98 V112 H560 V126" marker-end="url(#a)"/>
+  <text x="725" y="160" class="s">no → stop</text>
+
+  <!-- Lane 2: sources -->
+  <text x="20" y="222" class="lane">2 · SCRAPE (sources in parallel, each with a time budget)</text>
+  <line x1="480" y1="188" x2="480" y2="232" marker-end="url(#a)"/>
+  <text x="488" y="214" class="s">yes</text>
+  <g>
+    <rect class="box src" rx="8" x="20" y="236" width="172" height="76"/>
+    <text x="106" y="260" text-anchor="middle" class="h">LinkedIn</text>
+    <text x="106" y="279" text-anchor="middle" class="s">guest search: worldwide,</text>
+    <text x="106" y="295" text-anchor="middle" class="s">rotating countries, remote</text>
+
+    <rect class="box src" rx="8" x="207" y="236" width="172" height="76"/>
+    <text x="293" y="260" text-anchor="middle" class="h">Indeed / Google</text>
+    <text x="293" y="279" text-anchor="middle" class="s">python-jobspy,</text>
+    <text x="293" y="295" text-anchor="middle" class="s">rotating countries</text>
+
+    <rect class="box src" rx="8" x="394" y="236" width="172" height="76"/>
+    <text x="480" y="260" text-anchor="middle" class="h">Sector job board</text>
+    <text x="480" y="279" text-anchor="middle" class="s">board's own search API</text>
+    <text x="480" y="295" text-anchor="middle" class="s">(HTML fallback)</text>
+
+    <rect class="box src" rx="8" x="581" y="236" width="172" height="76"/>
+    <text x="667" y="260" text-anchor="middle" class="h">Public sector</text>
+    <text x="667" y="279" text-anchor="middle" class="s">NHS feed, civil-service</text>
+    <text x="667" y="295" text-anchor="middle" class="s">departments' postings</text>
+
+    <rect class="box src" rx="8" x="768" y="236" width="172" height="76"/>
+    <text x="854" y="260" text-anchor="middle" class="h">Careers sites</text>
+    <text x="854" y="279" text-anchor="middle" class="s">Workday, Oracle, Greenhouse,</text>
+    <text x="854" y="295" text-anchor="middle" class="s">Lever, Ashby, SmartRecruiters</text>
+  </g>
+  <path class="l" d="M106,312 V320 H854 M293,312 V320 M480,312 V320 M667,312 V320 M854,312 V320"/>
+
+  <rect class="box store" rx="8" x="20" y="332" width="410" height="50"/>
+  <text x="225" y="352" text-anchor="middle" class="s"><tspan font-weight="bold">Configuration:</tspan> roles.yaml (roles, tiers, keywords)</text>
+  <text x="225" y="369" text-anchor="middle" class="s">config.yaml · institutions.csv (target employers)</text>
+
+  <rect class="box side" rx="8" x="530" y="332" width="410" height="50"/>
+  <text x="735" y="352" text-anchor="middle" class="s"><tspan font-weight="bold">Side searches (background threads):</tspan></text>
+  <text x="735" y="369" text-anchor="middle" class="s">startups &amp; small firms (startups.yaml) · hackathons</text>
+
+  <!-- Lane 3: pipeline -->
+  <text x="20" y="410" class="lane">3 · FILTER, DEDUPE, ENRICH (jobscraper/main.py)</text>
+  <line x1="480" y1="320" x2="480" y2="422" marker-end="url(#a)"/>
+  <text x="488" y="400" class="s">raw results</text>
+
+  <rect class="box step" rx="8" x="250" y="424" width="460" height="66"/>
+  <text x="480" y="446" text-anchor="middle" class="h">① Quick filters + merge duplicates</text>
+  <text x="480" y="465" text-anchor="middle" class="s">title matches a role · not senior · location not excluded · within age limit</text>
+  <text x="480" y="481" text-anchor="middle" class="s">same job on several sites → one row (key = normalised title | company)</text>
+
+  <line x1="480" y1="490" x2="480" y2="518" marker-end="url(#a)"/>
+  <text x="488" y="509" class="s">candidates</text>
+
+  <rect class="box step" rx="8" x="250" y="520" width="460" height="56"/>
+  <text x="480" y="542" text-anchor="middle" class="h">② Compare with what's already saved</text>
+  <text x="480" y="561" text-anchor="middle" class="s">seen &amp; read before → keep; new or unread → read its description</text>
+
+  <rect class="box store" rx="8" x="760" y="520" width="180" height="56"/>
+  <text x="850" y="543" text-anchor="middle" class="h">data/jobs.json</text>
+  <text x="850" y="561" text-anchor="middle" class="s">every job seen, 30 days</text>
+  <line x1="710" y1="548" x2="758" y2="548" marker-start="url(#a)" marker-end="url(#a)"/>
+
+  <line x1="480" y1="576" x2="480" y2="604" marker-end="url(#a)"/>
+  <rect class="box step" rx="8" x="250" y="606" width="460" height="66"/>
+  <text x="480" y="628" text-anchor="middle" class="h">③ Read job descriptions</text>
+  <text x="480" y="647" text-anchor="middle" class="s">experience asked · qualifications asked · sponsorship Yes / No / Not stated</text>
+  <text x="480" y="663" text-anchor="middle" class="s">employer's own apply link · closed postings</text>
+
+  <line x1="480" y1="672" x2="480" y2="700" marker-end="url(#a)"/>
+  <rect class="box step" rx="8" x="250" y="702" width="460" height="66"/>
+  <text x="480" y="724" text-anchor="middle" class="h">④ Re-check every saved job against all rules</text>
+  <text x="480" y="743" text-anchor="middle" class="s">experience · qualifications · sponsorship (posting or employer register)</text>
+  <text x="480" y="759" text-anchor="middle" class="s">not closed · within age limit → NEW if never emailed</text>
+
+  <rect class="box store" rx="8" x="760" y="702" width="180" height="66"/>
+  <text x="850" y="724" text-anchor="middle" class="h">Sponsor registers</text>
+  <text x="850" y="742" text-anchor="middle" class="s">UK · US H-1B · NL lists</text>
+  <text x="850" y="758" text-anchor="middle" class="s">+ people-sponsored figures</text>
+  <line x1="758" y1="735" x2="712" y2="735" marker-end="url(#a)"/>
+
+  <rect class="box heal" rx="8" x="20" y="520" width="200" height="248"/>
+  <text x="120" y="546" text-anchor="middle" class="h">Self-healing</text>
+  <text x="120" y="564" text-anchor="middle" class="s">(healer.py, whole run)</text>
+  <text x="34" y="594" class="s">• retry failed searches</text>
+  <text x="34" y="616" class="s">• skip a site after 5 failures</text>
+  <text x="34" y="638" class="s">• rest failing careers sites</text>
+  <text x="34" y="660" class="s">• flag sudden drops</text>
+  <text x="34" y="682" class="s">• retry the email</text>
+  <text x="34" y="704" class="s">• send without a failed part</text>
+  <text x="34" y="726" class="s">• write HEALTH.md and</text>
+  <text x="44" y="742" class="s">last_run.json</text>
+  <line x1="220" y1="644" x2="248" y2="644" class="dash"/>
+
+  <!-- Lane 4: output -->
+  <text x="20" y="802" class="lane">4 · DELIVER</text>
+  <line x1="480" y1="768" x2="480" y2="814" marker-end="url(#a)"/>
+  <text x="488" y="794" class="s">matching jobs, NEW first</text>
+
+  <rect class="box out" rx="8" x="20" y="816" width="290" height="80"/>
+  <text x="165" y="840" text-anchor="middle" class="h w">Excel workbook</text>
+  <text x="165" y="859" text-anchor="middle" class="s w">Jobs · Remote · Graduate · Internships</text>
+  <text x="165" y="875" text-anchor="middle" class="s w">Government · Startups · Hackathons</text>
+  <text x="165" y="891" text-anchor="middle" class="s w">Sponsor Finder · Run Summary</text>
+
+  <rect class="box out" rx="8" x="335" y="816" width="290" height="80"/>
+  <text x="480" y="840" text-anchor="middle" class="h w">Email via SMTP</text>
+  <text x="480" y="859" text-anchor="middle" class="s w">top new jobs per section, run health,</text>
+  <text x="480" y="875" text-anchor="middle" class="s w">per-source counts, workbook attached</text>
+
+  <rect class="box out" rx="8" x="650" y="816" width="290" height="80"/>
+  <text x="795" y="840" text-anchor="middle" class="h w">Commit data/ back to repo</text>
+  <text x="795" y="859" text-anchor="middle" class="s w">jobs · descriptions · last_email_utc</text>
+  <text x="795" y="875" text-anchor="middle" class="s w">health · startups · hackathons</text>
+  <line x1="310" y1="856" x2="333" y2="856" marker-end="url(#a)"/>
+  <line x1="625" y1="856" x2="648" y2="856" marker-end="url(#a)"/>
+
+  <!-- Claude links -->
+  <line x1="480" y1="896" x2="480" y2="924" marker-end="url(#a)"/>
+  <rect class="box ai" rx="8" x="180" y="926" width="600" height="64"/>
+  <text x="480" y="949" text-anchor="middle" class="h">Every job: Apply · Tailor CV · Apply with Claude</text>
+  <text x="480" y="968" text-anchor="middle" class="s">opens Claude with the job ad typed in → tailored one-page CV → form filled in the browser</text>
+  <text x="480" y="983" text-anchor="middle" class="s">from a private profile; stops before Submit, the person reviews and submits</text>
+
+  <!-- Weekly -->
+  <text x="20" y="1030" class="lane">WEEKLY (discover.yml)</text>
+  <rect class="box weekly" rx="8" x="20" y="1042" width="440" height="80"/>
+  <text x="240" y="1065" text-anchor="middle" class="h">Find careers sites · download sponsor registers</text>
+  <text x="240" y="1085" text-anchor="middle" class="s">works out which hiring platform each target employer uses</text>
+  <text x="240" y="1102" text-anchor="middle" class="s">→ data/careers_sites.json · data/sponsor_registers.json</text>
+  <path class="l dash" d="M460,1082 H951 V286 H942" marker-end="url(#a)"/>
+  <path class="l dash" d="M951,751 H942" marker-end="url(#a)"/>
+  <text x="500" y="1074" class="s">feeds the careers-site list and the sponsor check</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMWM2N2I3ZC0zNjEyLTQ0OWQtODY0My1lMjZhM2NiMDBkNWIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCNJD9GX/wQaSD3OAU6bn5EAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4Mjc4NDQ3MC01NzFiLTQ5NzAtOTQyMC0zNjNlZDlhZDhmNzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNon4Gp68LwO0/3d1J9XpygZgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggt3/Gr7w9dkexdewdIQz+rccvaSW8aUAvZgG8DI8y+nGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKnCY4Or4mnlzY7uk0Hq7WkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOkkwey/pz9QGsTNXIRAMORkCMAzncT2815w2eKZZENIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS4BZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIxYzY3YjdkLTM2MTItNDQ5ZC04NjQzLWUyNmEzY2IwMGQ1Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY2MDgwZmNkLTg5OWMtNDk2YS04YjkwLTI4ZDM3MGFlM2Q4OXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC3f8avvD12R7F17B0hDP6txy9pJbxpQC9mAbwMjzL6caJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0qWudedNkKZ9tGR+hLef/tggBjJ+0GrRgPhjJn8y5yOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLqLocJQwJwCLTSzbQcPJ2UiOenKUfGogZ2J0DyjuWyB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJQC6Qaf9pzrMvRNpnsQie5Hvur7ZRmthtqj78SQb11i9ItZV0+m8W0GaKsb5AqaVeb9FLrB+r3OL1vpRkn97F0=</c2pa:manifest></metadata></svg>

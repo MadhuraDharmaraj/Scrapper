@@ -1,0 +1,24 @@
+# Roles to search for and match. Each keyword is searched on every site and used to match job titles.
+# tier 1 = most wanted. Edit freely: the next run uses the new list.
+roles:
+  - {id: ER1-1, tier: 1, category: Equity Research, title: Equity Research Analyst,
+     keywords: [Equity Research Analyst, Equity Research Associate, Research Associate Equities,
+                Sell-Side Equity Research, Buy-Side Equity Research]}
+  - {id: ER1-2, tier: 1, category: Equity Research, title: Equity Analyst,
+     keywords: [Equity Analyst, Sell-Side Analyst, Buy-Side Analyst, Fundamental Equity Analyst,
+                Fundamental Analyst]}
+  - {id: ER1-3, tier: 1, category: Equity Research, title: Sector Analyst,
+     keywords: [Sector Analyst, Industry Analyst]}
+  - {id: ER2-1, tier: 2, category: Investment Research, title: Investment Research Analyst,
+     keywords: [Investment Research Analyst, Investment Analyst, Portfolio Research Analyst]}
+  - {id: ER2-2, tier: 2, category: Investment Research, title: Financial Research Analyst,
+     keywords: [Financial Research Analyst]}
+special_roles:
+  graduate: {id: GRAD, tier: 1, category: Graduate schemes, title: Graduate Equity Research,
+             patterns: [Graduate Equity Research, Graduate Programme, Graduate Program,
+                        Analyst Program, Analyst Programme],
+             field_words: [research, equity, equities, investment]}
+  internship: {id: INTERN, tier: 1, category: Internships, title: Equity Research Intern,
+               patterns: [Equity Research Intern, Research Internship, Investment Research Intern,
+                          Summer Analyst, Internship, Intern],
+               field_words: [research, equity, equities, investment]}

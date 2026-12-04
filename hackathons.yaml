@@ -1,0 +1,10 @@
+# Always-open or recurring competitions added by hand.
+events:
+  - name: CFA Institute Research Challenge
+    organiser: CFA Institute
+    focus: Equity research report and pitch on a listed company
+    eligibility: University students (team entry through a university)
+    url: https://www.cfainstitute.org/societies/challenge
+    deadline: ""
+    format: In person, local to global rounds
+    prize: Global title, scholarships

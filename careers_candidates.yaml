@@ -1,0 +1,4 @@
+# Hints for careers-site discovery. Example:
+# Goldman Sachs: {platform: workday, url: "https://xxx.wd1.myworkdayjobs.com/wday/cxs/xxx/Site/jobs"}
+# Some Bank: {platform: oracle, host: "https://xxxx.fa.em2.oraclecloud.com", site: "CX_1"}
+{}

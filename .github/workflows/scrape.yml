@@ -1,0 +1,102 @@
+name: Equity research job digest
+
+on:
+  schedule:
+    - cron: "7 * * * *"          # hourly backup; the timer chain below is the main trigger
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Send the email"
+        type: boolean
+        default: true
+      chained:
+        description: "Started by the timer"
+        type: string
+        default: "false"
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    concurrency:
+      group: scraper-state
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Pull latest state
+        run: git pull --rebase origin main || true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt
+      - name: Is an email due?
+        id: due
+        run: |
+          DUE=$(python -m jobscraper.schedule due)
+          echo "Email due: $DUE"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.chained }}" != "true" ]; then
+            DUE=true   # manual runs always run
+          fi
+          echo "due=$DUE" >> "$GITHUB_OUTPUT"
+      - name: Scrape, build Excel, email
+        if: steps.due.outputs.due == 'true'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.send_email }}" = "false" ]; then
+            python -m jobscraper.main --no-email
+          else
+            python -m jobscraper.main
+          fi
+      - name: Upload workbook
+        if: always() && steps.due.outputs.due == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: er-jobs-excel
+          path: out/*.xlsx
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Save which jobs were already emailed
+        if: always() && steps.due.outputs.due == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "No state change"; exit 0; fi
+          git commit -m "Update seen jobs [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+  timer:
+    needs: scrape
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    concurrency:
+      group: scraper-timer
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml tzdata
+      - name: Wait for the next run start
+        run: python -m jobscraper.schedule wait
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run scrape.yml --ref main -f chained=true -f send_email=true
