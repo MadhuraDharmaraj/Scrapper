@@ -1,25 +1,22 @@
 {
- "broken": [
-  "linkedin"
- ],
- "candidates": 84,
- "descriptions_read": 83,
+ "broken": [],
+ "candidates": 135,
+ "descriptions_read": 51,
  "dropped": {
-  "age": 898,
-  "role": 577,
-  "senior": 20
+  "age": 895,
+  "role": 1019,
+  "senior": 119
  },
  "emailed": false,
  "errors": {
-  "descriptions": 1,
-  "linkedin": 5
+  "descriptions": 1
  },
  "excluded": {
-  "experience_words": 3,
-  "refuses_sponsorship": 2,
-  "sponsorship": 31,
+  "experience_words": 4,
+  "refuses_sponsorship": 3,
+  "sponsorship": 46,
   "unread": 1,
-  "years": 5
+  "years": 22
  },
  "fixed": [],
  "found": {
@@ -27,21 +24,19 @@
   "efinancialcareers": 240,
   "google": 0,
   "hackathons": 1,
-  "indeed": 96,
-  "linkedin": 0,
+  "indeed": 103,
+  "linkedin": 775,
   "startups": 0
  },
  "hackathons": 1,
- "matching": 42,
- "minutes": 2.5,
- "new": 42,
- "raw": 1603,
+ "matching": 59,
+ "minutes": 16.9,
+ "new": 59,
+ "raw": 2385,
  "startups": 0,
- "stored": 84,
- "time": "2026-12-04T20:30:42.768926+00:00",
+ "stored": 135,
+ "time": "2026-12-04T21:45:55.709176+00:00",
  "warnings": [
-  "linkedin: 5 failures in a row, skipped its remaining searches (HTTPError: 404 Client Error: Not Found for url: https://www.linkedin.com/jobs-guest/jobs/api/seeAllJobPostings/search?keywords=Buy-). Look at jobscraper/sources/linkedin.py",
-  "1 job descriptions not read within the time budget; they are read next run",
-  "Email failed after retries: Connection unexpectedly closed"
+  "1 job descriptions not read within the time budget; they are read next run"
  ]
 }

@@ -1,10 +1,15 @@
 {
  "boards": {
+  "AlphaSense": "greenhouse:alphasense",
   "Edison Group": "greenhouse:edison",
   "Hardman & Co": "none",
   "Jefferies": "none",
   "New Street Research": "none",
-  "Redburn Atlantic": "none"
+  "Quilter Cheviot": "none",
+  "Redburn Atlantic": "none",
+  "Tegus": "none",
+  "Third Bridge": "greenhouse:thirdbridge",
+  "Visible Alpha": "none"
  },
  "first_seen": {}
 }
