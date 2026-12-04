@@ -9,6 +9,10 @@ on:
         description: "Send the email"
         type: boolean
         default: true
+      test_email_only:
+        description: "Only send a one-line test email (no scraping)"
+        type: boolean
+        default: false
       chained:
         description: "Started by the timer"
         type: string
@@ -37,6 +41,13 @@ jobs:
           cache: pip
       - name: Install
         run: pip install -r requirements.txt
+      - name: Send a test email
+        if: inputs.test_email_only == true
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python -m jobscraper.mailer test
       - name: Is an email due?
         id: due
         run: |
@@ -45,6 +56,7 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.chained }}" != "true" ]; then
             DUE=true   # manual runs always run
           fi
+          if [ "${{ inputs.test_email_only }}" = "true" ]; then DUE=false; fi
           echo "due=$DUE" >> "$GITHUB_OUTPUT"
       - name: Scrape, build Excel, email
         if: steps.due.outputs.due == 'true'

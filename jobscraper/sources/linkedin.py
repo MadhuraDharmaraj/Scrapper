@@ -11,13 +11,17 @@ from ..models import Job
 from ..net import polite_get
 
 SEARCH = "https://www.linkedin.com/jobs-guest/jobs/api/seeAllJobPostings/search"
+WORLDWIDE_GEO = "92000000"
 JOB = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{id}"
 
 
 def search_url(keywords: str, location: str = "Worldwide", max_age_days: int = 5,
                levels=(1, 2), start: int = 0, remote: bool = False) -> str:
-    q = {"keywords": keywords, "location": location, "f_TPR": f"r{max_age_days * 86400}",
-         "start": start}
+    q = {"keywords": keywords, "f_TPR": f"r{max_age_days * 86400}", "start": start}
+    if location and location.lower() != "worldwide":
+        q["location"] = location
+    else:
+        q["geoId"] = WORLDWIDE_GEO
     if levels:
         q["f_E"] = ",".join(str(l) for l in levels)
     if remote:
@@ -66,8 +70,11 @@ def search(keywords: str, location: str = "Worldwide", pages: int = 3, max_age_d
     out = []
     for p in range(pages):
         r = polite_get(search_url(keywords, location, max_age_days, levels, p * 25, remote))
-        if r.status_code == 400 and p:
-            break
+        if r.status_code in (400, 404) and p:
+            break  # past the last page
+        if r.status_code == 404 and p == 0:
+            # the guest endpoint sometimes answers 404 to a query it dislikes; jobspy's client is the fallback
+            return _jobspy_fallback(keywords, location, pages, max_age_days, remote, tag)
         r.raise_for_status()
         cards = parse_cards(r.text)
         for j in cards:
@@ -111,3 +118,22 @@ def fetch_details(job_id: str) -> dict:
     r = polite_get(JOB.format(id=job_id))
     r.raise_for_status()
     return parse_job_page(r.text)
+
+
+def _jobspy_fallback(keywords, location, pages, max_age_days, remote, tag):
+    from jobspy import scrape_jobs
+    loc = None if (not location or location.lower() == "worldwide") else location
+    df = scrape_jobs(site_name=["linkedin"], search_term=keywords, location=loc, is_remote=remote,
+                     results_wanted=25 * pages, hours_old=max_age_days * 24, verbose=0)
+    from .jobspy_src import _clean
+    out = []
+    if df is None or df.empty:
+        return out
+    for _, r in df.iterrows():
+        url = str(_clean(r.get("job_url")))
+        m = re.search(r"/view/(?:[^/]*-)?(\d{6,})", url)
+        out.append(Job(title=str(_clean(r.get("title"))), company=str(_clean(r.get("company"))),
+                       location=str(_clean(r.get("location"))), url=url,
+                       posted=str(_clean(r.get("date_posted")) or "")[:10], sources=[tag],
+                       remote=remote, linkedin_id=m.group(1) if m else ""))
+    return out

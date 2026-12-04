@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import re
 import os
 import smtplib
 import ssl
@@ -64,14 +65,44 @@ def build_html(subject: str, new: list[Job], all_jobs: list[Job], startups: list
     return "".join(parts)
 
 
+def _clean_secret(v: str) -> str:
+    # Google shows app passwords in groups; copies can carry normal or non-breaking spaces
+    return re.sub(r"\s+", "", v or "", flags=re.UNICODE)
+
+
+def _send_once(host: str, port: int, user: str, pwd: str, msg: EmailMessage) -> None:
+    stage = "connect"
+    try:
+        if port == 465:
+            s = smtplib.SMTP_SSL(host, port, context=ssl.create_default_context(), timeout=60)
+        else:
+            s = smtplib.SMTP(host, port, timeout=60)
+            s.ehlo()
+            stage = "starttls"
+            s.starttls(context=ssl.create_default_context())
+            s.ehlo()
+        with s:
+            stage = "login"
+            s.login(user, pwd)
+            stage = "send"
+            s.send_message(msg)
+    except Exception as e:
+        raise RuntimeError(f"SMTP {host}:{port} failed at {stage}: {type(e).__name__}: {str(e)[:200]}") from e
+
+
 def send(subject: str, body_html: str, attachment: Path | None = None, retries: int = 3) -> None:
-    user = os.environ.get("GMAIL_USER", "").strip()
-    pwd = os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", "").strip()
-    to = os.environ.get("MAIL_TO", "").strip() or user
+    user = _clean_secret(os.environ.get("GMAIL_USER", ""))
+    pwd = _clean_secret(os.environ.get("GMAIL_APP_PASSWORD", ""))
+    to = _clean_secret(os.environ.get("MAIL_TO", "")) or user
     if not user or not pwd:
         raise RuntimeError("GMAIL_USER and GMAIL_APP_PASSWORD must be set to send email")
+    if "@" not in user:
+        raise RuntimeError("GMAIL_USER must be the full sending address, e.g. name@gmail.com")
+    if len(pwd) != 16 and os.environ.get("SMTP_HOST", "smtp.gmail.com") == "smtp.gmail.com":
+        print(f"Warning: GMAIL_APP_PASSWORD has {len(pwd)} characters after removing spaces; "
+              "a Gmail app password has 16. Make sure it is an app password, not the account password.")
     host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", "465"))
+    ports = [int(os.environ["SMTP_PORT"])] if os.environ.get("SMTP_PORT") else [465, 587]
     msg = EmailMessage()
     msg["Subject"], msg["From"], msg["To"] = subject, user, to
     msg.set_content("This email is best viewed as HTML. The workbook is attached.")
@@ -81,20 +112,29 @@ def send(subject: str, body_html: str, attachment: Path | None = None, retries: 
                            subtype="vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                            filename=attachment.name)
     delay = 10
+    errors = []
     for attempt in range(1, retries + 1):
-        try:
-            if port == 465:
-                with smtplib.SMTP_SSL(host, port, context=ssl.create_default_context(), timeout=60) as s:
-                    s.login(user, pwd)
-                    s.send_message(msg)
-            else:
-                with smtplib.SMTP(host, port, timeout=60) as s:
-                    s.starttls(context=ssl.create_default_context())
-                    s.login(user, pwd)
-                    s.send_message(msg)
-            return
-        except Exception:
-            if attempt == retries:
-                raise
+        for port in ports:
+            try:
+                _send_once(host, port, user, pwd, msg)
+                print(f"Email sent through {host}:{port}")
+                return
+            except RuntimeError as e:
+                errors.append(str(e))
+                print(str(e))
+                if "SMTPAuthenticationError" in str(e):
+                    raise RuntimeError(
+                        "Gmail rejected the login. Check that GMAIL_USER is the sending address and "
+                        "GMAIL_APP_PASSWORD is a 16-character app password for that same account. " + str(e))
+        if attempt < retries:
             time.sleep(delay)
             delay *= 3
+    raise RuntimeError(" | ".join(errors[-2:]))
+
+
+if __name__ == "__main__":
+    # python -m jobscraper.mailer test  -> sends a one-line test email
+    import sys
+    if sys.argv[1:2] == ["test"]:
+        send("Job scraper test email", "<p>The job scraper can send email.</p>")
+        print("Test email sent")
