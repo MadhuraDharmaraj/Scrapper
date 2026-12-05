@@ -1,43 +1,45 @@
 {
  "broken": [],
- "candidates": 122,
- "descriptions_read": 14,
+ "candidates": 117,
+ "descriptions_read": 15,
  "dropped": {
-  "age": 947,
-  "role": 1129,
-  "senior": 125
+  "age": 887,
+  "role": 1143,
+  "senior": 122
  },
  "emailed": true,
  "errors": {
-  "descriptions": 1
+  "linkedin": 1
  },
  "excluded": {
-  "experience_words": 4,
-  "refuses_sponsorship": 5,
-  "sponsorship": 62,
+  "experience_words": 5,
+  "refuses_sponsorship": 6,
+  "sponsorship": 69,
   "unread": 1,
-  "years": 26
+  "years": 27
  },
- "fixed": [],
+ "fixed": [
+  "linkedin: a search failed once and worked on retry",
+  "linkedin: a search failed once and worked on retry"
+ ],
  "found": {
-  "careers": 1390,
+  "careers": 1257,
   "efinancialcareers": 240,
   "google": 0,
   "hackathons": 1,
-  "indeed": 6,
-  "linkedin": 845,
+  "indeed": 5,
+  "linkedin": 1009,
   "startups": 0
  },
  "hackathons": 1,
- "matching": 63,
- "minutes": 15.0,
- "new": 2,
- "raw": 2481,
+ "matching": 68,
+ "minutes": 19.8,
+ "new": 5,
+ "raw": 2511,
  "startups": 0,
- "stored": 161,
- "time": "2026-12-05T05:00:23.668129+00:00",
+ "stored": 176,
+ "time": "2026-12-05T10:26:10.891071+00:00",
  "warnings": [
-  "1 job descriptions not read within the time budget; they are read next run",
-  "indeed found 6 jobs against a usual 103: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py"
+  "indeed found 5 jobs against a usual 103: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py"
  ]
 }
