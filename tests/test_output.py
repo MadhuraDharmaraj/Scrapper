@@ -42,3 +42,12 @@ def test_sponsors():
     nl = Job(title="x", company="Peel Hunt", location="Amsterdam, Netherlands")
     assert s.passes(nl)  # NL register empty -> safety valve
     assert country_of("Boston, MA") == "US" and country_of("Singapore") == ""
+
+
+def test_email_fits_gmail_clip_limit():
+    desc = "Equity research analyst covering European banks, building models and writing notes. " * 80
+    jobs = [Job(title=f"Equity Research Analyst {i}", company=f"Bank {i}", url=f"https://x/{i}",
+                description=desc, remote=i % 2 == 0, is_intern=i % 3 == 0) for i in range(60)]
+    h = mailer.build_html("Subject", jobs[:25], jobs, [], [], ["warn"], {"linkedin": 3})
+    assert len(h.encode("utf-8")) <= mailer.GMAIL_CLIP_BYTES
+    assert "Tailor CV" in h  # the new-jobs table keeps its Claude links

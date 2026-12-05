@@ -15,7 +15,7 @@ minutes earlier. A self-chaining timer job starts each run; an hourly scheduled 
 
 ## Where it looks
 
-LinkedIn (public guest search), Indeed and Google Jobs (python-jobspy), eFinancialCareers, and the
+LinkedIn (public guest search), Indeed (python-jobspy; Google Jobs is supported but off in `config.yaml` because it returned nothing), eFinancialCareers, and the
 careers sites (Workday, Oracle, Greenhouse, Lever, Ashby, SmartRecruiters) of the employers in
 `er_employers_suggested.csv` and `institutions.csv`. Side searches: boutique firms in
 `startups.yaml` and competitions in `hackathons.yaml` / Devpost.

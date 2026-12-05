@@ -139,9 +139,10 @@ def _careers_search(emp, site, terms, healer):
 def run_site(site: str, searches: list[Search], healer: Healer, budget_s: float) -> list[Job]:
     deadline = time.monotonic() + budget_s
     out = []
-    for s in sorted(searches):
+    ordered = sorted(searches)
+    for i, s in enumerate(ordered):
         if time.monotonic() > deadline:
-            healer.warnings.append(f"{site}: time budget used, {len(searches) - searches.index(s)} lower-priority searches cut")
+            healer.warnings.append(f"{site}: time budget used, {len(ordered) - i} lower-priority searches cut")
             break
         try:
             jobs = healer.run(site, s.fn, *s.args, **s.kwargs)
@@ -219,6 +220,8 @@ def enrich_all(queue: list[Job], healer: Healer, cfg: dict) -> int:
         except Exception as e:
             with lock:
                 healer.errors["descriptions"] = healer.errors.get("descriptions", 0) + 1
+            print(f"Description not read for {j.title!r} at {j.company!r} ({j.best_link}): "
+                  f"{type(e).__name__}: {str(e)[:200]}", file=sys.stderr, flush=True)
 
     # tier 1 first
     slow.sort(key=lambda j: (j.tier, j.posted or ""), reverse=False)

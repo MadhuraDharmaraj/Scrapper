@@ -154,6 +154,10 @@ def download() -> dict:
             if old.get(country):
                 result[country] = old[country]
             print(f"{country}: failed ({e}); kept previous ({len(old.get(country, {}))})")
+    if all(result.get(c) == old.get(c) for c in ("UK", "US", "NL")) and result["errors"] == old.get("errors", {}):
+        # same registers as last week: leave the 26 MB file alone so git doesn't commit it again
+        print("Sponsor registers unchanged; file not rewritten")
+        return old
     state.save("sponsor_registers.json", result)
     return result
 

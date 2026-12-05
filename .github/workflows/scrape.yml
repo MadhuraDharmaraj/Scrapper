@@ -30,12 +30,12 @@ jobs:
       group: scraper-state
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
       - name: Pull latest state
         run: git pull --rebase origin main || true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -50,13 +50,17 @@ jobs:
         run: python -m jobscraper.mailer test
       - name: Is an email due?
         id: due
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CHAINED: ${{ inputs.chained }}
+          TEST_EMAIL_ONLY: ${{ inputs.test_email_only }}
         run: |
           DUE=$(python -m jobscraper.schedule due)
           echo "Email due: $DUE"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.chained }}" != "true" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$CHAINED" != "true" ]; then
             DUE=true   # manual runs always run
           fi
-          if [ "${{ inputs.test_email_only }}" = "true" ]; then DUE=false; fi
+          if [ "$TEST_EMAIL_ONLY" = "true" ]; then DUE=false; fi
           echo "due=$DUE" >> "$GITHUB_OUTPUT"
       - name: Scrape, build Excel, email
         if: steps.due.outputs.due == 'true'
@@ -64,15 +68,17 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+          EVENT_NAME: ${{ github.event_name }}
+          SEND_EMAIL: ${{ inputs.send_email }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.send_email }}" = "false" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$SEND_EMAIL" = "false" ]; then
             python -m jobscraper.main --no-email
           else
             python -m jobscraper.main
           fi
       - name: Upload workbook
         if: always() && steps.due.outputs.due == 'true'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: er-jobs-excel
           path: out/*.xlsx
@@ -101,8 +107,8 @@ jobs:
       group: scraper-timer
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install pyyaml tzdata
