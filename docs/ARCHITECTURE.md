@@ -129,7 +129,7 @@ each run.
 |---|---|---|
 | LinkedIn | Public logged-out guest search, BeautifulSoup | Every role worldwide + rotating countries; experience levels; age limit; a few pages; remote-only search; target employers by name when their careers site can't be read |
 | Indeed | `python-jobspy` | Every role in rotating countries, keywords OR'd |
-| Google Jobs | `python-jobspy` (switchable) | One search per role title |
+| Google Jobs | `python-jobspy` (switchable; off since Dec 2026, returned 0 jobs) | One search per role title |
 | eFinancialCareers | The site's own JSON search API, HTML fallback | Each role's keywords. This sector board fits equity research well |
 | Employer careers sites | Public job APIs: Workday, Oracle, Greenhouse, Lever, Ashby, SmartRecruiters | Every target employer whose platform was discovered weekly |
 | Public sector | NHS Jobs feed; civil-service departments on LinkedIn | Keywords in `config.yaml` → `government` |

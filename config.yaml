@@ -6,7 +6,8 @@ email_timezone: Europe/London
 run_lead_minutes: 75            # each run starts this many minutes before its email time
 
 # --- Sources ------------------------------------------------------------------
-sources: [linkedin, efinancialcareers, indeed, google, careers]   # add "government" to enable it
+sources: [linkedin, efinancialcareers, indeed, careers]   # add "government" to enable it
+# "google" (Google Jobs via python-jobspy) is off: it returned 0 jobs on every run up to Dec 2026. Add it back to retry.
 max_age_days: 5
 linkedin_pages_per_search: 3
 linkedin_experience_levels: [1, 2]          # 1 = internship, 2 = entry level

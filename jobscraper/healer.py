@@ -26,6 +26,8 @@ REST_AFTER_RUNS = 3
 REST_DAYS = 3
 OUTAGE_SHARE = 0.4
 LOW_SHARE = 0.2
+ZERO_RUNS = 3          # warn when a job source finds nothing this many runs in a row
+ZERO_OK = {"startups", "hackathons", "government"}   # side searches where 0 is normal
 
 
 class CircuitOpen(Exception):
@@ -93,7 +95,13 @@ class Healer:
         until = self.state.get("resting", {}).get(employer)
         if not until:
             return False
-        if datetime.fromisoformat(until) <= now:
+        try:
+            until_dt = datetime.fromisoformat(until)
+        except (TypeError, ValueError):
+            until_dt = now  # unreadable date: end the rest rather than crash the run
+        if until_dt.tzinfo is None:
+            until_dt = until_dt.replace(tzinfo=timezone.utc)
+        if until_dt <= now:
             self.state["resting"].pop(employer, None)
             self.fixed.append(f"careers site of {employer} came back from its rest and was retried")
             return False
@@ -133,6 +141,13 @@ class Healer:
                     self.warnings.append(
                         f"{src} found {n} jobs against a usual {med:.0f}: likely blocked or the page layout "
                         f"changed. Look at {SOURCE_FILES.get(src.split(':')[0], 'jobscraper/sources')}")
+            # a source that is always 0 never gets a median above, so check zero streaks separately
+            recent = [h["found"].get(src) for h in hist[-(ZERO_RUNS - 1):] if src in h.get("found", {})]
+            if n == 0 and src not in ZERO_OK and len(recent) == ZERO_RUNS - 1 and not any(recent):
+                self.warnings.append(
+                    f"{src} found 0 jobs in each of the last {ZERO_RUNS} runs: it is probably broken or blocked. "
+                    f"Look at {SOURCE_FILES.get(src.split(':')[0], 'jobscraper/sources')}, or remove it from "
+                    "sources in config.yaml")
         hist.append({"time": now.isoformat(), "found": dict(self.found), "errors": dict(self.errors)})
         self.state["history"] = hist[-40:]
         state.save("health.json", self.state)

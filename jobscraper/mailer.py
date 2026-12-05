@@ -15,20 +15,24 @@ from .models import Job
 CSS = ("font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#1a1a1a")
 TH = "background:#1F3864;color:#fff;text-align:left;padding:6px 8px;font-size:12px"
 TD = "padding:5px 8px;border-bottom:1px solid #e5e5e5;vertical-align:top"
+# Gmail clips any message whose HTML is over 102 KB and hides the rest behind "View entire message".
+GMAIL_CLIP_BYTES = 95_000
+# Claude-link lengths tried in turn until the email fits; 0 = Apply link only (full links stay in the workbook).
+EMAIL_LINK_STEPS = (1500, 1000, 600, 0)
 
 
 def _a(url: str, text: str) -> str:
     return f'<a href="{html.escape(url, quote=True)}">{html.escape(text)}</a>' if url else ""
 
 
-def job_table(jobs: list[Job], limit: int) -> str:
+def job_table(jobs: list[Job], limit: int, link_len: int = 1500) -> str:
     if not jobs:
         return "<p>None this time.</p>"
     rows = []
     for j in jobs[:limit]:
         spons = j.sponsorship_posting if j.sponsorship_posting == "Yes" else (j.employer_register or j.sponsorship_posting)
-        links = " · ".join(x for x in (_a(j.best_link, "Apply"), _a(j.tailor_link(), "Tailor CV"),
-                                       _a(j.assist_apply_link(), "Apply with Claude")) if x)
+        claude = (_a(j.tailor_link(link_len), "Tailor CV"), _a(j.assist_apply_link(link_len), "Apply with Claude")) if link_len else ()
+        links = " · ".join(x for x in (_a(j.best_link, "Apply"), *claude) if x)
         new = '<b style="color:#2e7d32">NEW</b> ' if not j.emailed else ""
         rows.append(f"<tr><td style='{TD}'>{new}{html.escape(j.title)}</td><td style='{TD}'>{html.escape(j.company)}</td>"
                     f"<td style='{TD}'>{html.escape(j.location)}</td><td style='{TD}'>{html.escape(j.posted or '')}</td>"
@@ -40,16 +44,27 @@ def job_table(jobs: list[Job], limit: int) -> str:
 
 def build_html(subject: str, new: list[Job], all_jobs: list[Job], startups: list[dict],
                hackathons: list[dict], health: list[str], counts: dict, top: int = 25) -> str:
+    """The digest, kept under Gmail's clipping size by shortening the Claude links if needed."""
+    body = ""
+    for n in EMAIL_LINK_STEPS:
+        body = _build_html(subject, new, all_jobs, startups, hackathons, health, counts, top, n)
+        if len(body.encode("utf-8")) <= GMAIL_CLIP_BYTES:
+            break
+    return body
+
+
+def _build_html(subject: str, new: list[Job], all_jobs: list[Job], startups: list[dict],
+                hackathons: list[dict], health: list[str], counts: dict, top: int, link_len: int) -> str:
     parts = [f"<div style='{CSS}'><h2 style='margin:0 0 8px'>{html.escape(subject)}</h2>",
-             "<p>Each job has <b>Apply</b>, <b>Tailor CV</b> and <b>Apply with Claude</b> links. The full list, "
-             "with every column, is in the attached workbook (opens in Excel or Google Sheets).</p>",
-             "<h3>New jobs</h3>", job_table(new, top)]
+             "<p>New jobs have <b>Apply</b>, <b>Tailor CV</b> and <b>Apply with Claude</b> links. The full list, "
+             "with every column and every link, is in the attached workbook (opens in Excel or Google Sheets).</p>",
+             "<h3>New jobs</h3>", job_table(new, top, link_len)]
     for title, sub in (("Remote jobs", [j for j in all_jobs if j.remote]),
                        ("Graduate schemes", [j for j in all_jobs if j.is_grad]),
                        ("Internships", [j for j in all_jobs if j.is_intern]),
                        ("Public-sector jobs", [j for j in all_jobs if j.is_gov])):
         if sub:
-            parts += [f"<h3>{title}</h3>", job_table(sub, 10)]
+            parts += [f"<h3>{title}</h3>", job_table(sub, 10, 0)]
     if startups:
         items = "".join(f"<li>{html.escape(s['firm'])}: {_a(s.get('link', ''), s['title'])} ({html.escape(s.get('location', ''))})</li>"
                         for s in startups[:15])
