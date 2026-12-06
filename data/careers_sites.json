@@ -104,6 +104,10 @@
    "platform": "smartrecruiters",
    "token": "lvmh"
   },
+  "Lonza": {
+   "platform": "smartrecruiters",
+   "token": "lonza"
+  },
   "Lyft": {
    "platform": "greenhouse",
    "token": "lyft"
@@ -185,5 +189,5 @@
    "token": "zscaler"
   }
  },
- "updated": "2026-12-04T20:26:23.641365+00:00"
+ "updated": "2026-12-06T12:29:51.440832+00:00"
 }
