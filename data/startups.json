@@ -11,6 +11,10 @@
   "Third Bridge": "greenhouse:thirdbridge",
   "Visible Alpha": "none"
  },
- "emailed": [],
- "first_seen": {}
+ "emailed": [
+  "Third Bridge|Sector Analyst, India Equity Research [Industrials, Metals and Energy]"
+ ],
+ "first_seen": {
+  "Third Bridge|Sector Analyst, India Equity Research [Industrials, Metals and Energy]": "2026-12-11T10:45:34.667275+00:00"
+ }
 }
