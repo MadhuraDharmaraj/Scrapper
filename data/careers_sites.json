@@ -140,6 +140,10 @@
    "platform": "greenhouse",
    "token": "roblox"
   },
+  "ServiceNow": {
+   "platform": "smartrecruiters",
+   "token": "servicenow"
+  },
   "Snowflake": {
    "platform": "ashby",
    "token": "snowflake"
@@ -189,5 +193,5 @@
    "token": "zscaler"
   }
  },
- "updated": "2026-12-06T12:29:51.440832+00:00"
+ "updated": "2026-12-13T18:12:17.463884+00:00"
 }
