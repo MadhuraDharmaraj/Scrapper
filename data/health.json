@@ -488,6 +488,18 @@
     "startups": 1
    },
    "time": "2026-12-13T11:00:57.839395+00:00"
+  },
+  {
+   "errors": {},
+   "found": {
+    "careers": 1268,
+    "efinancialcareers": 240,
+    "hackathons": 2,
+    "indeed": 1,
+    "linkedin": 585,
+    "startups": 1
+   },
+   "time": "2026-12-13T18:27:53.711120+00:00"
   }
  ],
  "resting": {}
