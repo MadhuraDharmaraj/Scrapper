@@ -1,11 +1,11 @@
 {
  "broken": [],
- "candidates": 118,
- "descriptions_read": 2,
+ "candidates": 120,
+ "descriptions_read": 1,
  "dropped": {
-  "age": 986,
-  "role": 887,
-  "senior": 132
+  "age": 1030,
+  "role": 1023,
+  "senior": 110
  },
  "emailed": true,
  "errors": {},
@@ -18,24 +18,23 @@
   "years": 67
  },
  "fixed": [
-  "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry"
  ],
  "found": {
-  "careers": 1264,
+  "careers": 1381,
   "efinancialcareers": 240,
   "hackathons": 2,
-  "indeed": 11,
-  "linkedin": 872,
+  "indeed": 37,
+  "linkedin": 834,
   "startups": 1
  },
  "hackathons": 2,
- "matching": 37,
- "minutes": 14.1,
+ "matching": 38,
+ "minutes": 14.4,
  "new": 1,
- "raw": 2387,
+ "raw": 2492,
  "startups": 1,
- "stored": 402,
- "time": "2026-12-14T04:59:38.630150+00:00",
+ "stored": 403,
+ "time": "2026-12-14T10:59:53.231841+00:00",
  "warnings": []
 }
