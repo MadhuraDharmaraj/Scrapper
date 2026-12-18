@@ -1,14 +1,14 @@
 # Scraper health
 
-Last run: 2026-12-18T10:58:12.976601+00:00
+Last run: 2026-12-18T17:00:42.148595+00:00
 
 ## Needs a look
 
-- indeed found 1 jobs against a usual 12: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py
+- 1 job descriptions not read within the time budget; they are read next run
 
 ## Fixed automatically
 
-- linkedin: a search failed once and worked on retry
+- Nothing
 
 ## Resting careers sites
 
@@ -16,22 +16,21 @@ Last run: 2026-12-18T10:58:12.976601+00:00
 
 ## Totals
 
-- raw: 2223
-- candidates: 112
-- descriptions_read: 3
-- stored: 505
-- matching: 25
-- new: 1
-- startups: 1
+- raw: 2453
+- candidates: 125
+- descriptions_read: 11
+- stored: 516
+- matching: 29
+- new: 4
+- startups: 2
 - hackathons: 2
-- minutes: 12.7
+- minutes: 14.9
 - emailed: True
 
 ## Jobs found per source, recent runs
 
 | Run | careers | efinancialcareers | hackathons | indeed | linkedin | startups |
 |---|---|---|---|---|---|---|
-| 2026-12-16T17:06 | 1374 | 240 | 2 | 2 | 575 | 0 |
 | 2026-12-16T22:59 | 1243 | 240 | 2 | 11 | 650 | 0 |
 | 2026-12-17T04:59 | 1366 | 240 | 2 | 92 | 679 | 0 |
 | 2026-12-17T11:01 | 1234 | 240 | 2 | 3 | 705 | 1 |
@@ -39,3 +38,4 @@ Last run: 2026-12-18T10:58:12.976601+00:00
 | 2026-12-18T02:20 | 1365 | 240 | 2 | 97 | 789 | 1 |
 | 2026-12-18T05:01 | 1234 | 240 | 2 | 96 | 618 | 1 |
 | 2026-12-18T10:58 | 1225 | 240 | 2 | 1 | 757 | 1 |
+| 2026-12-18T17:00 | 1231 | 240 | 2 | 30 | 952 | 2 |
