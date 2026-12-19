@@ -1,40 +1,42 @@
 {
  "broken": [],
- "candidates": 139,
- "descriptions_read": 9,
+ "candidates": 135,
+ "descriptions_read": 8,
  "dropped": {
-  "age": 998,
-  "role": 1213,
-  "senior": 141
+  "age": 932,
+  "role": 1120,
+  "senior": 132
  },
  "emailed": true,
- "errors": {},
+ "errors": {
+  "descriptions": 1
+ },
  "excluded": {
   "age": 144,
   "experience_words": 15,
   "refuses_sponsorship": 15,
-  "sponsorship": 231,
+  "sponsorship": 235,
   "unread": 3,
-  "years": 89
+  "years": 91
  },
  "fixed": [],
  "found": {
-  "careers": 1369,
+  "careers": 1241,
   "efinancialcareers": 240,
   "hackathons": 2,
-  "indeed": 4,
-  "linkedin": 1189,
+  "indeed": 9,
+  "linkedin": 1102,
   "startups": 2
  },
  "hackathons": 2,
- "matching": 32,
- "minutes": 16.1,
- "new": 4,
- "raw": 2802,
+ "matching": 34,
+ "minutes": 12.7,
+ "new": 2,
+ "raw": 2592,
  "startups": 2,
- "stored": 529,
- "time": "2026-12-19T05:01:39.729616+00:00",
+ "stored": 537,
+ "time": "2026-12-19T10:58:12.342763+00:00",
  "warnings": [
-  "indeed found 4 jobs against a usual 20: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py"
+  "1 job descriptions not read within the time budget; they are read next run"
  ]
 }
