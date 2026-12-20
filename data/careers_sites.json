@@ -176,6 +176,10 @@
    "platform": "ashby",
    "token": "union"
   },
+  "Veolia": {
+   "platform": "smartrecruiters",
+   "token": "veolia"
+  },
   "Wayfair": {
    "platform": "smartrecruiters",
    "token": "wayfair"
@@ -193,5 +197,5 @@
    "token": "zscaler"
   }
  },
- "updated": "2026-12-13T18:12:17.463884+00:00"
+ "updated": "2026-12-20T10:21:50.101108+00:00"
 }
