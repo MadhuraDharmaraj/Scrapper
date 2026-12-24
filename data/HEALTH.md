@@ -1,6 +1,6 @@
 # Scraper health
 
-Last run: 2026-12-24T17:00:36.094637+00:00
+Last run: 2026-12-24T22:59:30.867062+00:00
 
 ## Needs a look
 
@@ -16,22 +16,21 @@ Last run: 2026-12-24T17:00:36.094637+00:00
 
 ## Totals
 
-- raw: 3020
-- candidates: 123
-- descriptions_read: 2
-- stored: 666
-- matching: 32
+- raw: 3138
+- candidates: 131
+- descriptions_read: 7
+- stored: 673
+- matching: 33
 - new: 1
 - startups: 1
 - hackathons: 2
-- minutes: 15.1
+- minutes: 13.8
 - emailed: True
 
 ## Jobs found per source, recent runs
 
 | Run | careers | efinancialcareers | hackathons | indeed | linkedin | startups |
 |---|---|---|---|---|---|---|
-| 2026-12-22T23:00 | 1593 | 240 | 2 | 10 | 1231 | 2 |
 | 2026-12-23T04:59 | 1404 | 240 | 2 | 30 | 1234 | 2 |
 | 2026-12-23T10:59 | 1583 | 240 | 2 | 93 | 1154 | 2 |
 | 2026-12-23T16:59 | 1586 | 240 | 2 | 2 | 1305 | 2 |
@@ -39,3 +38,4 @@ Last run: 2026-12-24T17:00:36.094637+00:00
 | 2026-12-24T04:59 | 1589 | 240 | 2 | 71 | 1295 | 2 |
 | 2026-12-24T11:00 | 1588 | 240 | 2 | 1 | 1339 | 1 |
 | 2026-12-24T17:00 | 1406 | 240 | 2 | 10 | 1364 | 1 |
+| 2026-12-24T22:59 | 1587 | 240 | 2 | 27 | 1284 | 1 |
