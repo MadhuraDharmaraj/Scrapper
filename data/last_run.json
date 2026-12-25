@@ -1,16 +1,16 @@
 {
  "broken": [],
- "candidates": 131,
- "descriptions_read": 7,
+ "candidates": 130,
+ "descriptions_read": 1,
  "dropped": {
-  "age": 1264,
-  "role": 1270,
-  "senior": 145
+  "age": 1137,
+  "role": 1074,
+  "senior": 190
  },
  "emailed": true,
  "errors": {},
  "excluded": {
-  "age": 181,
+  "age": 185,
   "experience_words": 18,
   "refuses_sponsorship": 25,
   "sponsorship": 299,
@@ -19,20 +19,20 @@
  },
  "fixed": [],
  "found": {
-  "careers": 1587,
+  "careers": 1406,
   "efinancialcareers": 240,
   "hackathons": 2,
-  "indeed": 27,
-  "linkedin": 1284,
+  "indeed": 75,
+  "linkedin": 1213,
   "startups": 1
  },
  "hackathons": 2,
- "matching": 33,
- "minutes": 13.8,
+ "matching": 30,
+ "minutes": 13.9,
  "new": 1,
- "raw": 3138,
+ "raw": 2934,
  "startups": 1,
- "stored": 673,
- "time": "2026-12-24T22:59:30.867062+00:00",
+ "stored": 674,
+ "time": "2026-12-25T04:59:22.934864+00:00",
  "warnings": []
 }

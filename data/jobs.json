@@ -207,7 +207,7 @@
   "easy_apply": "Company website",
   "emailed": true,
   "employer_register": "Yes (UK register)",
-  "excluded": "",
+  "excluded": "age",
   "experience_words": "",
   "experience_years": null,
   "extra": {},
@@ -482,7 +482,7 @@
   "easy_apply": "Company website",
   "emailed": true,
   "employer_register": "Yes (US register)",
-  "excluded": "",
+  "excluded": "age",
   "experience_words": "",
   "experience_years": null,
   "extra": {},
@@ -1458,7 +1458,7 @@
   "easy_apply": "Company website",
   "emailed": true,
   "employer_register": "Yes (US register)",
-  "excluded": "",
+  "excluded": "age",
   "experience_words": "",
   "experience_years": 2,
   "extra": {},
@@ -2817,6 +2817,45 @@
   "tier": 1,
   "title": "Bloomberg Intelligence – Technology Equity Research Associate – 12 month Contract",
   "url": "https://www.linkedin.com/jobs/view/4491979270"
+ },
+ "bloomberg intelligence technology hardware equity research associate 7 month contract|bloomberg": {
+  "apply_url": "https://bloomberg.avature.net/careers/JobDetail/Bloomberg-Intelligence-Technology-Hardware-Equity-Research-Associate-7-Month-Contract/46719",
+  "category": "Equity Research",
+  "closed": false,
+  "company": "Bloomberg",
+  "cos_count": null,
+  "description": "Bloomberg brings transparency to global markets and the decisions that move them. More than 375,000 professionals — from the world’s top banks, financial institutions, governments, and think tanks — rely on our data, news and insights every day. Our multi-format journalism extends our reach to more than 100 million readers and viewers worldwide. Behind it all are colleagues across 60+ countries who ask bigger questions, challenge convention and solve complex problems together. Whatever your role, you’ll have the opportunity to make an impact from day one and keep growing as your ambitions do.\n\nBloomberg Intelligence (BI) delivers independent, data-driven research and interactive datasets integrated into the Bloomberg Terminal, helping investment professionals make decisions faster. BI combines analyst expertise with interactive data, proprietary models and emerging technologies, including AI and automation, to deliver faster, deeper and more differentiated research. With 500+ research professionals, BI provides company, credit, industry and strategy research across major global markets, covering 135+ industries and 2,000+ companies, including perspectives on company fundamentals as well as government policy, litigation and ESG. Our research and datasets are delivered through curated Terminal dashboards and interactive research decks, with underlying data typically one click away, drawing on proprietary Bloomberg sources and 600+ data contributors.\n\n**What's in it for you:**\n\nBloomberg Intelligence is seeking a Technology Hardware Equity Research Associate for a seven-month contract role based in New York. You will support the Senior Hardware Analyst on Bloomberg Intelligence's Technology team, assisting with financial modeling, data aggregation and visualization, client and event preparation, research, insight generation and writing. The role will draw on company financial information, industry data, Bloomberg datasets, financial models, issuer calls and company announcements to support the team's research and analysis. You will occasionally travel to or Princeton, New Jersey office to connect with the team.\n\n**We'll trust you to:**\n\n* Actively contribute to the team's research and analytical activities, including a heavy focus on data aggregation, financial modeling and analysis.\n* Support ad hoc projects, topical reports and other special initiatives focused on company, industry and emerging technology themes.\n* Monitor major company and industry developments, analyze relevant data and synthesize findings to support the team's research.\n* Support the development of presentations, slide decks and other materials for external meetings, events, media appearances, podcast preparation and internal initiatives.\n* Collaborate with teams across Bloomberg and with external company, industry and data professionals to support research and content development.\n* Work with Bloomberg data and core business teams to help enhance content, datasets and functionality across the Bloomberg Terminal.\n* Use generative AI, machine learning tools and automation to improve research workflows, data discovery, modeling and content development.\n\n**You need to have:**\n\n* A Bachelor's degree, preferably in Finance, Economics, Accounting or a related field\n* At least a year of relevant experience in financial research, investment analysis or an industry-focused analytical role.\n* A solid understanding of financial statements, financial analysis and modeling\n* Strong analytical skills, including the ability to identify trends, inconsistencies and unusual patterns in financial data.\n* Knowledge of the Technology sector.\n* Strong Microsoft Excel skills.\n* Curiosity, attention to detail and sound judgment.\n* Strong organizational skills, with the ability to manage multiple priorities and meet deadlines.\n* Strong written communication and presentation skills.\n* Ability and willingness to adopt new technologies, including generative AI and automation, to improve research workflows, increase efficiency and support data-driven analysis.\n* Candidates must be legally authorized to work in the United States without the need for employer sponsorship now or in the future. (This position is not eligible for visa sponsorship).\n\n**We'd love to see:**\n\n* CFA designation and/or MBA degree, and/or graduate educational experience.\n* Experience using Python and/or visualization tools (i.e Power BI, Tableau, or Qlik Sense).\n* Previous work experience with the Bloomberg Terminal. Let us know what your favorite functions are!\n\n**If this sounds like you:**\n\nApply if you think we're a good match and we'll get in touch with you to let you know next steps. In the meantime, check out http://www.bloomberg.com/professional/bloomberg-intelligence/.\n\nWe are an equal opportunity employer and value diversity at our company. We do not discriminate on the basis of race, religion, color, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status.\n\nSalary Range = 50 - 55 USD Hourly\n\n  \n\nThe referenced salary range is based on the Company's good faith belief at the time of posting. Actual compensation may vary based on factors such as geographic location, work experience, market conditions, education/training and skill level.  \n  \n\nWe offer one of the most comprehensive and generous benefits plans available and offer a range of total rewards that may include merit increases, incentive compensation (exempt roles only), paid holidays, paid time off, medical, dental, vision, short and long term disability benefits, 401(k) +match, life insurance, and various wellness programs, among others. The Company does not provide benefits directly to contingent workers/contractors and interns.\n\nDiscover what makes Bloomberg unique - watch our podcast series for an inside look at our culture, values, and the people behind our success.\n\n  \n\n**Accommodations**\n------------------\n\nBloomberg provides reasonable adjustment/accommoda",
+  "easy_apply": "",
+  "emailed": true,
+  "employer_register": "Yes (US register)",
+  "excluded": "",
+  "experience_words": "",
+  "experience_years": null,
+  "extra": {},
+  "first_seen": "2026-12-25T04:45:28.757682+00:00",
+  "h1b_count": 296,
+  "is_gov": false,
+  "is_grad": false,
+  "is_intern": false,
+  "licence": "Worker (A rating)",
+  "linkedin_id": "",
+  "location": "New York, NY, USA",
+  "posted": "2026-12-24",
+  "qualifications": "CFA",
+  "read": true,
+  "recruiter": false,
+  "remote": false,
+  "role_id": "ER1-1",
+  "role_title": "Equity Research Analyst",
+  "sources": [
+   "indeed"
+  ],
+  "sponsorship_evidence": "",
+  "sponsorship_posting": "Not stated",
+  "target_employer": "",
+  "tier": 1,
+  "title": "Bloomberg Intelligence - Technology Hardware Equity Research Associate - 7 Month Contract",
+  "url": "https://www.indeed.com/viewjob?jk=d7f559de7db5d9ec"
  },
  "btig research equity research associate analyst chemicals|btig": {
   "apply_url": "",
@@ -8621,7 +8660,7 @@
   "easy_apply": "Company website",
   "emailed": true,
   "employer_register": "Yes (US register)",
-  "excluded": "",
+  "excluded": "age",
   "experience_words": "",
   "experience_years": 2,
   "extra": {},
@@ -9357,7 +9396,7 @@
   "url": "https://www.linkedin.com/jobs/view/4467425813"
  },
  "equity research associate reits|jefferies": {
-  "apply_url": "",
+  "apply_url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5242",
   "category": "Equity Research",
   "closed": false,
   "company": "Jefferies",
@@ -9386,7 +9425,8 @@
   "role_id": "ER1-1",
   "role_title": "Equity Research Analyst",
   "sources": [
-   "linkedin"
+   "linkedin",
+   "indeed"
   ],
   "sponsorship_evidence": "",
   "sponsorship_posting": "Not stated",
@@ -25693,7 +25733,7 @@
   "url": "https://www.efinancialcareers.com/jobs-United_States-NY-Manhattan-Underwriting_Investment_Analyst.id25108196"
  },
  "underwriting investment research analyst fig investment research group|capitalone": {
-  "apply_url": "",
+  "apply_url": "https://www.capitalonecareers.com/job/-/-/1732/104972899424",
   "category": "Investment Research",
   "closed": false,
   "company": "Capital One",
@@ -25722,7 +25762,8 @@
   "role_id": "ER2-1",
   "role_title": "Investment Research Analyst",
   "sources": [
-   "linkedin"
+   "linkedin",
+   "indeed"
   ],
   "sponsorship_evidence": "“At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.",
   "sponsorship_posting": "No",
