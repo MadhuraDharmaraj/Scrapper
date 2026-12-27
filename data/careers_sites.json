@@ -104,6 +104,10 @@
    "platform": "smartrecruiters",
    "token": "lvmh"
   },
+  "Legal & General": {
+   "platform": "smartrecruiters",
+   "token": "legalandgeneral"
+  },
   "Lonza": {
    "platform": "smartrecruiters",
    "token": "lonza"
@@ -185,8 +189,8 @@
    "token": "wayfair"
   },
   "Western Digital": {
-   "platform": "smartrecruiters",
-   "token": "westerndigital"
+   "platform": "ashby",
+   "token": "western"
   },
   "William Blair": {
    "platform": "greenhouse",
@@ -197,5 +201,5 @@
    "token": "zscaler"
   }
  },
- "updated": "2026-12-20T10:21:50.101108+00:00"
+ "updated": "2026-12-27T10:58:20.137750+00:00"
 }
