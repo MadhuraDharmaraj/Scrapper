@@ -2,20 +2,6 @@
  "careers_fail": {},
  "history": [
   {
-   "errors": {
-    "descriptions": 1
-   },
-   "found": {
-    "careers": 1365,
-    "efinancialcareers": 240,
-    "hackathons": 2,
-    "indeed": 97,
-    "linkedin": 789,
-    "startups": 1
-   },
-   "time": "2026-12-18T02:20:16.841728+00:00"
-  },
-  {
    "errors": {},
    "found": {
     "careers": 1234,
@@ -502,6 +488,18 @@
     "startups": 1
    },
    "time": "2026-12-27T17:00:09.954862+00:00"
+  },
+  {
+   "errors": {},
+   "found": {
+    "careers": 1375,
+    "efinancialcareers": 240,
+    "hackathons": 2,
+    "indeed": 1,
+    "linkedin": 1210,
+    "startups": 1
+   },
+   "time": "2026-12-27T23:01:19.916093+00:00"
   }
  ],
  "resting": {}
