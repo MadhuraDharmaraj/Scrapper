@@ -9,20 +9,6 @@
     "careers": 1247,
     "efinancialcareers": 240,
     "hackathons": 2,
-    "indeed": 36,
-    "linkedin": 1296,
-    "startups": 2
-   },
-   "time": "2026-12-19T17:00:13.060199+00:00"
-  },
-  {
-   "errors": {
-    "descriptions": 1
-   },
-   "found": {
-    "careers": 1247,
-    "efinancialcareers": 240,
-    "hackathons": 2,
     "indeed": 107,
     "linkedin": 1140,
     "startups": 2
@@ -496,6 +482,18 @@
     "startups": 1
    },
    "time": "2026-12-29T10:56:00.698888+00:00"
+  },
+  {
+   "errors": {},
+   "found": {
+    "careers": 1378,
+    "efinancialcareers": 240,
+    "hackathons": 2,
+    "indeed": 0,
+    "linkedin": 1060,
+    "startups": 1
+   },
+   "time": "2026-12-29T17:00:03.519153+00:00"
   }
  ],
  "resting": {}
