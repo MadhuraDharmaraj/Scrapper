@@ -1,23 +1,22 @@
 {
  "broken": [],
- "candidates": 88,
- "descriptions_read": 1,
+ "candidates": 92,
+ "descriptions_read": 5,
  "dropped": {
-  "age": 1322,
-  "role": 444,
-  "senior": 53
+  "age": 1226,
+  "role": 487,
+  "senior": 58
  },
  "emailed": true,
  "errors": {
-  "descriptions": 2,
-  "linkedin": 3
+  "descriptions": 1
  },
  "excluded": {
   "age": 216,
   "experience_words": 19,
   "refuses_sponsorship": 27,
-  "sponsorship": 333,
-  "unread": 5,
+  "sponsorship": 337,
+  "unread": 4,
   "years": 123
  },
  "fixed": [
@@ -31,28 +30,26 @@
   "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry",
+  "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry"
  ],
  "found": {
-  "careers": 1523,
+  "careers": 1377,
   "efinancialcareers": 240,
   "hackathons": 2,
-  "indeed": 0,
-  "linkedin": 220,
+  "indeed": 7,
+  "linkedin": 422,
   "startups": 1
  },
  "hackathons": 2,
- "matching": 10,
- "minutes": 27.2,
- "new": 0,
- "raw": 1983,
+ "matching": 11,
+ "minutes": 24.3,
+ "new": 1,
+ "raw": 2046,
  "startups": 1,
- "stored": 733,
- "time": "2026-12-31T11:12:40.540526+00:00",
+ "stored": 737,
+ "time": "2026-12-31T17:09:55.892998+00:00",
  "warnings": [
-  "linkedin: time budget used, 6 lower-priority searches cut",
-  "2 job descriptions not read within the time budget; they are read next run",
-  "indeed found 0 jobs against a usual 6: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py",
-  "linkedin found 220 jobs against a usual 1112: likely blocked or the page layout changed. Look at jobscraper/sources/linkedin.py"
+  "1 job descriptions not read within the time budget; they are read next run"
  ]
 }
