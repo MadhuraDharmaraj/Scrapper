@@ -1,16 +1,15 @@
 {
  "broken": [],
- "candidates": 99,
- "descriptions_read": 2,
+ "candidates": 93,
+ "descriptions_read": 0,
  "dropped": {
-  "age": 1219,
-  "role": 460,
-  "senior": 66
+  "age": 1310,
+  "role": 512,
+  "senior": 73
  },
  "emailed": true,
  "errors": {
-  "descriptions": 1,
-  "linkedin": 2
+  "linkedin": 5
  },
  "excluded": {
   "age": 217,
@@ -26,29 +25,25 @@
   "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry",
-  "linkedin: a search failed once and worked on retry",
-  "linkedin: a search failed once and worked on retry",
-  "linkedin: a search failed once and worked on retry",
   "linkedin: a search failed once and worked on retry"
  ],
  "found": {
-  "careers": 1368,
+  "careers": 1512,
   "efinancialcareers": 240,
   "hackathons": 2,
-  "indeed": 0,
-  "linkedin": 380,
+  "indeed": 8,
+  "linkedin": 365,
   "startups": 1
  },
  "hackathons": 2,
  "matching": 14,
- "minutes": 26.6,
+ "minutes": 25.7,
  "new": 0,
- "raw": 1988,
+ "raw": 2125,
  "startups": 1,
  "stored": 750,
- "time": "2027-01-02T05:12:02.072997+00:00",
+ "time": "2027-01-02T11:11:13.319218+00:00",
  "warnings": [
-  "1 job descriptions not read within the time budget; they are read next run",
-  "indeed found 0 jobs against a usual 7: likely blocked or the page layout changed. Look at jobscraper/sources/jobspy_src.py"
+  "linkedin: time budget used, 10 lower-priority searches cut"
  ]
 }
